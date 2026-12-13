@@ -1,0 +1,23 @@
+{
+ "model": "nano-banana-2",
+ "res": "1K",
+ "aspect": "1:1",
+ "items": [
+  {
+   "id": "back_thor",
+   "n": 2,
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text. Keep the chibi proportions exactly as in the attached image (big head, short body).",
+   "refs": [
+    "art/src/thor.png"
+   ]
+  },
+  {
+   "id": "back_loki",
+   "n": 2,
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text. Keep the chibi proportions exactly as in the attached image (big head, short body).",
+   "refs": [
+    "art/src/loki.png"
+   ]
+  }
+ ]
+}
