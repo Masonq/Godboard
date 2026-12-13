@@ -1,0 +1,8 @@
+boss_agares: ok 6.0 cr 30ms
+boss_belphegor: ok 6.0 cr 29ms
+boss_aim: ok 6.0 cr 42ms
+boss_mammon: ok 6.0 cr 34ms
+boss_amon: ok 6.0 cr 47ms
+boss_plutus: ok 6.0 cr 51ms
+boss_gaap: ok 6.0 cr 47ms
+balance: {"code": 200, "msg": "success", "data": 326.0}
