@@ -1,0 +1,77 @@
+{
+ "model": "nano-banana-3",
+ "items": [
+  {
+   "id": "face_skull",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_ui/face_seal.png"
+   ],
+   "prompt": "Redraw the attached die-face texture as a NEW face of the same die set: identical flat square bone-marble tile with the same subtle cracks, colour, lighting and the same engraved inlaid antique-gold style, symbol centered and the same size as in the reference. The new symbol: a human SKULL seen from the front. Fill the whole square edge to edge, no border, no text."
+  },
+  {
+   "id": "face_moon",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_ui/face_seal.png"
+   ],
+   "prompt": "Redraw the attached die-face texture as a NEW face of the same die set: identical flat square bone-marble tile with the same subtle cracks, colour, lighting and the same engraved inlaid antique-gold style, symbol centered and the same size as in the reference. The new symbol: a crescent MOON with a small star. Fill the whole square edge to edge, no border, no text."
+  },
+  {
+   "id": "rune_skull",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_runes/rune_eye.png"
+   ],
+   "prompt": "Game UI asset, front view: a single small RUNE EMBLEM icon for a dark gothic fantasy card game, same style, size and rendering as the attached emblem (bold simple silhouette, thick shapes, thin dark outline, soft glow) so they read as one set at very small size. The emblem: a bone-white human SKULL with dark eye sockets glowing faint violet, cracked, slightly yellowed bone. It fills about 85% of the image, centered, nothing cropped. Background is perfectly flat solid pure green #00FF00, no glow on the background, no drop shadow. No text."
+  },
+  {
+   "id": "rune_moon",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_runes/rune_eye.png"
+   ],
+   "prompt": "Game UI asset, front view: a single small RUNE EMBLEM icon for a dark gothic fantasy card game, same style, size and rendering as the attached emblem (bold simple silhouette, thick shapes, thin dark outline, soft glow) so they read as one set at very small size. The emblem: a bold crescent MOON of glowing pale silver with a soft violet-blue glow, one small sharp star beside it. It fills about 85% of the image, centered, nothing cropped. Background is perfectly flat solid pure green #00FF00, no glow on the background, no drop shadow. No text."
+  },
+  {
+   "id": "card_crescent",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer. Full-bleed artwork edge to edge. No text, no letters, no frame, no border. Subject: a silver crescent-moon shaped sickle blade spinning through the air, leaving an arc of pale violet moonlight, a huge full moon behind the cathedral windows."
+  },
+  {
+   "id": "card_veil",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer. Full-bleed artwork edge to edge. No text, no letters, no frame, no border. Subject: a translucent veil of pale violet moonlight mist forming a protective dome-shaped shield in the air, a crescent moon sigil glowing in its center, red demonic sparks bouncing off it."
+  },
+  {
+   "id": "card_curse",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer. Full-bleed artwork edge to edge. No text, no letters, no frame, no border. Subject: a floating cursed skull wrapped in black ribbons with glowing violet eye sockets, dark smoke tendrils and occult runes of light circling it."
+  },
+  {
+   "id": "card_execute",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer. Full-bleed artwork edge to edge. No text, no letters, no frame, no border. Subject: a huge executioner's axe with a skull engraved on its blade falling down in a powerful arc, a blood-red glow along the edge, a pile of skulls below, dramatic."
+  }
+ ]
+}
