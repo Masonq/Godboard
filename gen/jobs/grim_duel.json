@@ -1,0 +1,94 @@
+{
+ "model": "nano-banana-3",
+ "items": [
+  {
+   "id": "foe_a",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the attached reference image exactly, but it is a DIFFERENT character, a HUMAN demon hunter, not a demon. No text, no letters, no logos, no watermark, no border. Full-body illustration of a young woman demon hunter with short silver hair and a scar, dark leather armour with silver buckles, a long dark red coat, a heavy crossbow in her hands, bolts on her belt, a pendant with a holy symbol. Standing pose, slightly turned 3/4 toward the viewer, confident and dangerous. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "foe_b",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the attached reference image exactly, but it is a DIFFERENT character, a HUMAN demon hunter, not a demon. No text, no letters, no logos, no watermark, no border. Full-body illustration of a tall grim hooded monk-inquisitor in a black and dark red robe with gold embroidery, a heavy smoking censer on a chain in one hand and a thick iron-bound book in the other, glowing runes on the book, his face half hidden in the hood. Standing pose, slightly turned 3/4 toward the viewer, confident and dangerous. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "foe_c",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the attached reference image exactly, but it is a DIFFERENT character, a HUMAN demon hunter, not a demon. No text, no letters, no logos, no watermark, no border. Full-body illustration of a battle-worn templar knight in dented steel plate armour with a white and red tabard, a big two-handed sword resting on his shoulder, a short grey beard, determined face, no helmet, a dice-and-skull emblem on the tabard. Standing pose, slightly turned 3/4 toward the viewer, confident and dangerous. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "foe_d",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the attached reference image exactly, but it is a DIFFERENT character, a HUMAN demon hunter, not a demon. No text, no letters, no logos, no watermark, no border. Full-body illustration of a witch hunter in a wide-brimmed black hat and long black leather coat, two ornate flintlock pistols, a silver stake on the belt, a red scarf, sharp eyes, gloves, gothic cross on a chain. Standing pose, slightly turned 3/4 toward the viewer, confident and dangerous. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "bg_duel",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/bg_lair_now.png"
+   ],
+   "prompt": "Vertical mobile game background for a premium dark gothic fantasy game, same painting style, rendering and quality as the attached image (rich painterly brushwork, crisp details, warm candlelight, crimson glow, deep shadows), but a DIFFERENT place. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters. The middle of the image is calm and dark (buttons are drawn over it). The place: an underground dueling pit of demon hunters: a round arena floor of dark stone with a large carved sigil of two crossed swords and a skull, iron railings and stone tiers around it, banners, torches and braziers with fire, chains hanging from the vault."
+  },
+  {
+   "id": "hall_arena",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/layout_hall.png"
+   ],
+   "prompt": "Redraw the attached vertical game background as a NEW painting with a DIFFERENT subject: keep only the same composition, perspective, camera height and layout (a deep hall seen from the front, the central floor area stays open, the lower part stays simple and dark because a character and an altar are drawn over it). Do not copy the objects of the attached image. Subject: a dueling hall of demon hunters: a round stone arena with crossed swords carved on the floor, torches and braziers, banners with a dice-and-skull emblem, stone tiers with iron railings, chains. Premium dark gothic fantasy painting, rich painterly detail, warm torchlight and crimson glow, deep shadows. Empty of characters. Fill the whole image edge to edge. No text, no letters."
+  },
+  {
+   "id": "lg_bronze",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [],
+   "prompt": "Game UI asset: a single LEAGUE EMBLEM badge for a dark gothic fantasy game, front view, symmetric, ornate shield-shaped emblem with crossed swords behind it and a skull or dice motif in the centre, rich painterly game-icon rendering with crisp details and soft glow, it fills about 85% of the image, centered, nothing cropped. Background perfectly flat solid pure green #00FF00, no shadow on the background. No text, no letters, no numbers. Material and colour: worn dark BRONZE and copper with a simple design."
+  },
+  {
+   "id": "lg_silver",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [],
+   "prompt": "Game UI asset: a single LEAGUE EMBLEM badge for a dark gothic fantasy game, front view, symmetric, ornate shield-shaped emblem with crossed swords behind it and a skull or dice motif in the centre, rich painterly game-icon rendering with crisp details and soft glow, it fills about 85% of the image, centered, nothing cropped. Background perfectly flat solid pure green #00FF00, no shadow on the background. No text, no letters, no numbers. Material and colour: polished SILVER and steel with blue gems, more ornate."
+  },
+  {
+   "id": "lg_gold",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [],
+   "prompt": "Game UI asset: a single LEAGUE EMBLEM badge for a dark gothic fantasy game, front view, symmetric, ornate shield-shaped emblem with crossed swords behind it and a skull or dice motif in the centre, rich painterly game-icon rendering with crisp details and soft glow, it fills about 85% of the image, centered, nothing cropped. Background perfectly flat solid pure green #00FF00, no shadow on the background. No text, no letters, no numbers. Material and colour: shining GOLD with red rubies, very ornate, small wings."
+  },
+  {
+   "id": "lg_flame",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [],
+   "prompt": "Game UI asset: a single LEAGUE EMBLEM badge for a dark gothic fantasy game, front view, symmetric, ornate shield-shaped emblem with crossed swords behind it and a skull or dice motif in the centre, rich painterly game-icon rendering with crisp details and soft glow, it fills about 85% of the image, centered, nothing cropped. Background perfectly flat solid pure green #00FF00, no shadow on the background. No text, no letters, no numbers. Material and colour: black iron and molten gold engulfed in hellish ORANGE-RED FLAMES, horns, glowing."
+  },
+  {
+   "id": "lg_prince",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [],
+   "prompt": "Game UI asset: a single LEAGUE EMBLEM badge for a dark gothic fantasy game, front view, symmetric, ornate shield-shaped emblem with crossed swords behind it and a skull or dice motif in the centre, rich painterly game-icon rendering with crisp details and soft glow, it fills about 85% of the image, centered, nothing cropped. Background perfectly flat solid pure green #00FF00, no shadow on the background. No text, no letters, no numbers. Material and colour: black obsidian and royal gold with a crown on top, purple and crimson gems, big demonic wings and a halo of fire, the most epic."
+  }
+ ]
+}
