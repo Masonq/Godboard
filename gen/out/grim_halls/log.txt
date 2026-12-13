@@ -1,0 +1,9 @@
+hall_agares: ok 6.0 cr 30ms
+hall_amon: ok 6.0 cr 27ms
+hall_plutus: ok 6.0 cr 28ms
+hall_gaap: ok 6.0 cr 31ms
+hall_aim: ok 6.0 cr 28ms
+hall_belphegor: ok 6.0 cr 32ms
+hall_baal: ok 6.0 cr 54ms
+hall_mammon: ok 6.0 cr 46ms
+balance: {"code": 200, "msg": "success", "data": 22.0}
