@@ -1,0 +1,122 @@
+{
+ "model": "nano-banana-3",
+ "items": [
+  {
+   "id": "card_whirl",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: three curved blades spinning in a whirlwind vortex of steel and crimson light trails, sparks flying, motion blur arcs."
+  },
+  {
+   "id": "card_fireball",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: a roaring ball of hellfire with a demonic skull face forming in the flames, flying forward, embers and smoke."
+  },
+  {
+   "id": "card_ward",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: a glowing circular protective seal: a golden pentagram sigil floating in the air like a shield, radiating warm golden light that blocks a burst of red sparks hitting it."
+  },
+  {
+   "id": "card_cut",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: a gloved hand holding a short hooked knife low, slicing a quick precise cut, a thin line of red light, shadowy assassin silhouette in the background."
+  },
+  {
+   "id": "card_chains",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: heavy black iron chains bursting out of the darkness and wrapping around, in the center a huge glowing demonic EYE with a slit pupil bound by the chains."
+  },
+  {
+   "id": "card_bleed",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: a ritual blade dripping blood into an ornate golden chalice, the blood glowing red and rising as a healing mist."
+  },
+  {
+   "id": "card_brand",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: a red-hot iron branding rod with a demonic sigil at its tip, glowing orange-white, smoke and sparks, pressed forward toward the viewer."
+  },
+  {
+   "id": "card_wall",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: a towering wall made of many glowing golden seal sigils stacked like shields in a dark corridor, a demon's claw scraping against it in vain."
+  },
+  {
+   "id": "card_censer",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: a swinging ornate gold church censer on chains, pouring thick holy smoke and small flames, candles behind."
+  },
+  {
+   "id": "card_eclipse",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: a black sun eclipse with a burning crimson corona in a dark sky, an enormous eye shape formed by the eclipse, ravens flying."
+  },
+  {
+   "id": "card_inferno",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: a colossal firestorm erupting from cracked hellish ground, pillars of fire and molten rock, apocalyptic."
+  },
+  {
+   "id": "card_relic",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: a sacred golden reliquary with a crystal containing a glowing holy shard, radiating pure white-gold light rays that push away dark smoke."
+  },
+  {
+   "id": "card_judgment",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: a gigantic flaming sword descending from a split stormy sky onto the earth, beams of judgment light, an hourglass silhouette in the clouds."
+  }
+ ]
+}
