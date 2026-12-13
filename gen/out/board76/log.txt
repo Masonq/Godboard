@@ -1,0 +1,4 @@
+board76_1: ok 6.0 cr 37ms
+board76_0: ok 6.0 cr 65ms
+board76_2: ok 6.0 cr 67ms
+balance: {"code": 200, "msg": "success", "data": 638.4}
