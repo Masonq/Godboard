@@ -1,7 +1,7 @@
 import json, os, sys, time, urllib.request, subprocess, functools
 print=functools.partial(print,flush=True)
 KEY=os.environ['KIE_API_KEY']; B=sys.argv[1]
-RAW='https://raw.githubusercontent.com/Masonq/Godboard/main/'
+RAW='https://raw.githubusercontent.com/Masonq/Godboard/'+os.environ.get('GITHUB_SHA','main')+'/'
 jobs=json.load(open(f'gen/jobs/{B}.json'))
 out=f'gen/out/{B}'; os.makedirs(out,exist_ok=True)
 def api(method,url,body=None):
