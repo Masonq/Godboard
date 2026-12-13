@@ -1,0 +1,15 @@
+{
+ "model": "nano-banana-3",
+ "res": "2K",
+ "aspect": "9:16",
+ "items": [
+  {
+   "id": "arena_empty",
+   "n": 2,
+   "prompt": "Edit the attached arena image: REMOVE the tiled game board completely. In its place leave one plain, smooth, empty stone platform surface (no tiles, no grid, no lines, no rune line, no patterns), keeping the thin gold border around the platform edge. Keep EVERYTHING else identical: camera angle, framing, sky, temple, portal, banners, walls, plants, all four braziers with fire, the bench with 8 round pedestals, the floor. No characters, no text, no UI.",
+   "refs": [
+    "art/ref/arena_liked.png"
+   ]
+  }
+ ]
+}
