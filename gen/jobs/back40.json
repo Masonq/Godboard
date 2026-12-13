@@ -1,0 +1,295 @@
+{
+ "model": "nano-banana-3",
+ "res": "1K",
+ "aspect": "1:1",
+ "items": [
+  {
+   "id": "anubis",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/anubis.png"
+   ]
+  },
+  {
+   "id": "ares",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/ares.png"
+   ]
+  },
+  {
+   "id": "artemis",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/artemis.png"
+   ]
+  },
+  {
+   "id": "athena",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/athena.png"
+   ]
+  },
+  {
+   "id": "baba_yaga",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/baba_yaga.png"
+   ]
+  },
+  {
+   "id": "bastet",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/bastet.png"
+   ]
+  },
+  {
+   "id": "bogatyr",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/bogatyr.png"
+   ]
+  },
+  {
+   "id": "fenrir",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/fenrir.png"
+   ]
+  },
+  {
+   "id": "freya",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/freya.png"
+   ]
+  },
+  {
+   "id": "hades",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/hades.png"
+   ]
+  },
+  {
+   "id": "heimdall",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/heimdall.png"
+   ]
+  },
+  {
+   "id": "horus",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/horus.png"
+   ]
+  },
+  {
+   "id": "isis",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/isis.png"
+   ]
+  },
+  {
+   "id": "jorogumo",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/jorogumo.png"
+   ]
+  },
+  {
+   "id": "jotun",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/jotun.png"
+   ]
+  },
+  {
+   "id": "kappa",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/kappa.png"
+   ]
+  },
+  {
+   "id": "kitsune",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/kitsune.png"
+   ]
+  },
+  {
+   "id": "koschei",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/koschei.png"
+   ]
+  },
+  {
+   "id": "leshy",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/leshy.png"
+   ]
+  },
+  {
+   "id": "loki",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/loki.png"
+   ]
+  },
+  {
+   "id": "medusa",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/medusa.png"
+   ]
+  },
+  {
+   "id": "minotaur",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/minotaur.png"
+   ]
+  },
+  {
+   "id": "mummy",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/mummy.png"
+   ]
+  },
+  {
+   "id": "nekomata",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/nekomata.png"
+   ]
+  },
+  {
+   "id": "odin",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/odin.png"
+   ]
+  },
+  {
+   "id": "oni",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/oni.png"
+   ]
+  },
+  {
+   "id": "perun",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/perun.png"
+   ]
+  },
+  {
+   "id": "poseidon",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/poseidon.png"
+   ]
+  },
+  {
+   "id": "ra",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/ra.png"
+   ]
+  },
+  {
+   "id": "raijin",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/raijin.png"
+   ]
+  },
+  {
+   "id": "rusalka",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/rusalka.png"
+   ]
+  },
+  {
+   "id": "sekhmet",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/sekhmet.png"
+   ]
+  },
+  {
+   "id": "set",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/set.png"
+   ]
+  },
+  {
+   "id": "tengu",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/tengu.png"
+   ]
+  },
+  {
+   "id": "thor",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/thor.png"
+   ]
+  },
+  {
+   "id": "valkyrie",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/valkyrie.png"
+   ]
+  },
+  {
+   "id": "vodyanoy",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/vodyanoy.png"
+   ]
+  },
+  {
+   "id": "yuki_onna",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/yuki_onna.png"
+   ]
+  },
+  {
+   "id": "zeus",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/zeus.png"
+   ]
+  },
+  {
+   "id": "zmey",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/zmey.png"
+   ]
+  },
+  {
+   "id": "thor_transp",
+   "prompt": "The attached image is a chibi game character. Redraw EXACTLY the same character (same design, colors, outfit, weapon, proportions, art style, size in frame) but seen from BEHIND in a 3/4 back view: we see the back of the head and back, the character faces away from the viewer and slightly up-left, as if standing on a game board looking at enemies far ahead. Full body, feet visible, same plain light grey background, generous margins, character about 60% of image height, centered. No text.",
+   "refs": [
+    "art/src/thor.png"
+   ],
+   "bg": "transparent"
+  }
+ ]
+}
