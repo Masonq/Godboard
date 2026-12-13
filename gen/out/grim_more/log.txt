@@ -1,0 +1,7 @@
+bot_avatar: ok 4.0 cr 23ms
+boss_gaap: ok 6.0 cr 26ms
+hall_baal: ok 6.0 cr 35ms
+promo_wrath: ok 6.0 cr 29ms
+bot_banner: ok 6.0 cr 32ms
+hall_belphegor: ok 6.0 cr 45ms
+balance: {"code": 200, "msg": "success", "data": 988.0}
