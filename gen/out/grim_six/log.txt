@@ -1,0 +1,9 @@
+face_skull: ok 4.0 cr 26ms
+face_moon: ok 4.0 cr 24ms
+card_crescent: ok 4.0 cr 25ms
+card_veil: ok 4.0 cr 22ms
+card_curse: ok 4.0 cr 21ms
+rune_skull: ok 4.0 cr 40ms
+rune_moon: ok 4.0 cr 48ms
+card_execute: ok 4.0 cr 36ms
+balance: {"code": 200, "msg": "success", "data": 884.0}
