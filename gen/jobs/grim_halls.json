@@ -1,0 +1,77 @@
+{
+ "model": "nano-banana-3",
+ "items": [
+  {
+   "id": "hall_baal",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/hall_baal.png"
+   ],
+   "prompt": "Redraw the attached vertical game background from scratch as a NEW higher-quality painting, keeping the same composition, perspective, camera height and layout (the central floor area stays open and the lower part stays simple and dark because a demon and an altar are drawn over it). Subject: a dark gothic throne hall of the King of the East: moonlit tall windows, cobwebs, candles, a red rose window. Premium dark gothic fantasy painting, rich painterly detail, warm candlelight and crimson glow, deep shadows, atmospheric haze. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters."
+  },
+  {
+   "id": "hall_agares",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/hall_agares.png"
+   ],
+   "prompt": "Redraw the attached vertical game background from scratch as a NEW higher-quality painting, keeping the same composition, perspective, camera height and layout (the central floor area stays open and the lower part stays simple and dark because a demon and an altar are drawn over it). Subject: a flooded ruined crypt hall with cracked stone floor and earthquake fissures glowing orange, river water, old banners. Premium dark gothic fantasy painting, rich painterly detail, warm candlelight and crimson glow, deep shadows, atmospheric haze. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters."
+  },
+  {
+   "id": "hall_amon",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/hall_amon.png"
+   ],
+   "prompt": "Redraw the attached vertical game background from scratch as a NEW higher-quality painting, keeping the same composition, perspective, camera height and layout (the central floor area stays open and the lower part stays simple and dark because a demon and an altar are drawn over it). Subject: a hall of black stone with burning braziers and fire, raven feathers and wolf skulls. Premium dark gothic fantasy painting, rich painterly detail, warm candlelight and crimson glow, deep shadows, atmospheric haze. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters."
+  },
+  {
+   "id": "hall_belphegor",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/hall_belphegor.png"
+   ],
+   "prompt": "Redraw the attached vertical game background from scratch as a NEW higher-quality painting, keeping the same composition, perspective, camera height and layout (the central floor area stays open and the lower part stays simple and dark because a demon and an altar are drawn over it). Subject: a drowsy royal hall of sloth in violet haze, heavy curtains, sleeping candles, cushions and smoke. Premium dark gothic fantasy painting, rich painterly detail, warm candlelight and crimson glow, deep shadows, atmospheric haze. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters."
+  },
+  {
+   "id": "hall_plutus",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/hall_plutus.png"
+   ],
+   "prompt": "Redraw the attached vertical game background from scratch as a NEW higher-quality painting, keeping the same composition, perspective, camera height and layout (the central floor area stays open and the lower part stays simple and dark because a demon and an altar are drawn over it). Subject: a usurer vault hall with toll gates, scales, chains and piles of coins. Premium dark gothic fantasy painting, rich painterly detail, warm candlelight and crimson glow, deep shadows, atmospheric haze. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters."
+  },
+  {
+   "id": "hall_gaap",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/hall_gaap.png"
+   ],
+   "prompt": "Redraw the attached vertical game background from scratch as a NEW higher-quality painting, keeping the same composition, perspective, camera height and layout (the central floor area stays open and the lower part stays simple and dark because a demon and an altar are drawn over it). Subject: a cold hall of chains: chains hang from the ceiling, iron cages, blue-grey mist. Premium dark gothic fantasy painting, rich painterly detail, warm candlelight and crimson glow, deep shadows, atmospheric haze. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters."
+  },
+  {
+   "id": "hall_aim",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/hall_aim.png"
+   ],
+   "prompt": "Redraw the attached vertical game background from scratch as a NEW higher-quality painting, keeping the same composition, perspective, camera height and layout (the central floor area stays open and the lower part stays simple and dark because a demon and an altar are drawn over it). Subject: a burning library hall: shelves of books on fire, falling embers, smoke. Premium dark gothic fantasy painting, rich painterly detail, warm candlelight and crimson glow, deep shadows, atmospheric haze. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters."
+  },
+  {
+   "id": "hall_mammon",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/hall_mammon.png"
+   ],
+   "prompt": "Redraw the attached vertical game background from scratch as a NEW higher-quality painting, keeping the same composition, perspective, camera height and layout (the central floor area stays open and the lower part stays simple and dark because a demon and an altar are drawn over it). Subject: a hall of gold: piles of gold coins, golden pillars and statues, a bright golden gate in the distance. Premium dark gothic fantasy painting, rich painterly detail, warm candlelight and crimson glow, deep shadows, atmospheric haze. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters."
+  }
+ ]
+}
