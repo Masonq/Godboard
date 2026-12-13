@@ -1,0 +1,201 @@
+{
+ "model": "nano-banana-3",
+ "res": "1K",
+ "aspect": "1:1",
+ "items": [
+  {
+   "id": "cls_warrior",
+   "refs": [
+    "art/ref/icons_ref.jpg"
+   ],
+   "prompt": "Use the attached image ONLY as style reference for synergy icons. Create ONE single round emblem icon, same style as the reference: a flat dark dark red disc with a thin red ring border, and in the center a clean flat silhouette symbol in light salmon tint: a crossed sword. Simple, bold, readable at 32 px, no text, no numbers. The icon is centered and fills 80% of a plain flat light grey background."
+  },
+  {
+   "id": "cls_mage",
+   "refs": [
+    "art/ref/icons_ref.jpg"
+   ],
+   "prompt": "Use the attached image ONLY as style reference for synergy icons. Create ONE single round emblem icon, same style as the reference: a flat dark deep violet disc with a thin purple ring border, and in the center a clean flat silhouette symbol in light lilac tint: a magic staff with a glowing star orb. Simple, bold, readable at 32 px, no text, no numbers. The icon is centered and fills 80% of a plain flat light grey background."
+  },
+  {
+   "id": "cls_guardian",
+   "refs": [
+    "art/ref/icons_ref.jpg"
+   ],
+   "prompt": "Use the attached image ONLY as style reference for synergy icons. Create ONE single round emblem icon, same style as the reference: a flat dark dark steel blue disc with a thin silver-blue ring border, and in the center a clean flat silhouette symbol in light pale blue tint: a big round shield. Simple, bold, readable at 32 px, no text, no numbers. The icon is centered and fills 80% of a plain flat light grey background."
+  },
+  {
+   "id": "cls_hunter",
+   "refs": [
+    "art/ref/icons_ref.jpg"
+   ],
+   "prompt": "Use the attached image ONLY as style reference for synergy icons. Create ONE single round emblem icon, same style as the reference: a flat dark dark green disc with a thin green ring border, and in the center a clean flat silhouette symbol in light light green tint: a drawn bow with an arrow. Simple, bold, readable at 32 px, no text, no numbers. The icon is centered and fills 80% of a plain flat light grey background."
+  },
+  {
+   "id": "cls_assassin",
+   "refs": [
+    "art/ref/icons_ref.jpg"
+   ],
+   "prompt": "Use the attached image ONLY as style reference for synergy icons. Create ONE single round emblem icon, same style as the reference: a flat dark dark brown disc with a thin tan ring border, and in the center a clean flat silhouette symbol in light beige tint: a hooded face with two daggers. Simple, bold, readable at 32 px, no text, no numbers. The icon is centered and fills 80% of a plain flat light grey background."
+  },
+  {
+   "id": "cls_healer",
+   "refs": [
+    "art/ref/icons_ref.jpg"
+   ],
+   "prompt": "Use the attached image ONLY as style reference for synergy icons. Create ONE single round emblem icon, same style as the reference: a flat dark dark teal disc with a thin teal ring border, and in the center a clean flat silhouette symbol in light mint tint: a glowing ankh-like healing cross with leaves. Simple, bold, readable at 32 px, no text, no numbers. The icon is centered and fills 80% of a plain flat light grey background."
+  },
+  {
+   "id": "pan_olympus",
+   "refs": [
+    "art/ref/icons_ref.jpg"
+   ],
+   "prompt": "Use the attached image ONLY as style reference for synergy icons. Create ONE single round emblem icon, same style as the reference: a flat dark dark navy disc with a thin gold ring border, and in the center a clean flat silhouette symbol in light gold tint: a lightning bolt over a greek column. Simple, bold, readable at 32 px, no text, no numbers. The icon is centered and fills 80% of a plain flat light grey background."
+  },
+  {
+   "id": "pan_asgard",
+   "refs": [
+    "art/ref/icons_ref.jpg"
+   ],
+   "prompt": "Use the attached image ONLY as style reference for synergy icons. Create ONE single round emblem icon, same style as the reference: a flat dark dark slate blue disc with a thin light blue ring border, and in the center a clean flat silhouette symbol in light ice blue tint: a viking winged helmet with a rune. Simple, bold, readable at 32 px, no text, no numbers. The icon is centered and fills 80% of a plain flat light grey background."
+  },
+  {
+   "id": "pan_egypt",
+   "refs": [
+    "art/ref/icons_ref.jpg"
+   ],
+   "prompt": "Use the attached image ONLY as style reference for synergy icons. Create ONE single round emblem icon, same style as the reference: a flat dark dark ochre disc with a thin orange gold ring border, and in the center a clean flat silhouette symbol in light sand gold tint: the eye of Horus. Simple, bold, readable at 32 px, no text, no numbers. The icon is centered and fills 80% of a plain flat light grey background."
+  },
+  {
+   "id": "pan_slavic",
+   "refs": [
+    "art/ref/icons_ref.jpg"
+   ],
+   "prompt": "Use the attached image ONLY as style reference for synergy icons. Create ONE single round emblem icon, same style as the reference: a flat dark dark forest green disc with a thin bronze ring border, and in the center a clean flat silhouette symbol in light pale green tint: a firebird feather inside a slavic sun symbol. Simple, bold, readable at 32 px, no text, no numbers. The icon is centered and fills 80% of a plain flat light grey background."
+  },
+  {
+   "id": "pan_japan",
+   "refs": [
+    "art/ref/icons_ref.jpg"
+   ],
+   "prompt": "Use the attached image ONLY as style reference for synergy icons. Create ONE single round emblem icon, same style as the reference: a flat dark dark crimson disc with a thin red ring border, and in the center a clean flat silhouette symbol in light pink tint: a torii gate with a fox mask. Simple, bold, readable at 32 px, no text, no numbers. The icon is centered and fills 80% of a plain flat light grey background."
+  },
+  {
+   "id": "ui_shop_panel",
+   "aspect": "16:9",
+   "refs": [
+    "art/ref/battle_ref.jpg",
+    "art/ref/arena_style.png"
+   ],
+   "prompt": "Isolated mobile game UI asset on a plain flat light grey background, nothing else in the image. Same painted fantasy style and palette as the attached reference (dark purple stone, ornate gold trims, warm glow). A wide horizontal empty UI panel frame: dark purple-navy inner surface, ornate carved gold and dark stone border with small gems in the corners, slightly rounded, fills 95% width. No text, no letters, no numbers, no characters."
+  },
+  {
+   "id": "ui_card_grey",
+   "aspect": "3:4",
+   "refs": [
+    "art/ref/battle_ref.jpg",
+    "art/ref/arena_style.png"
+   ],
+   "prompt": "Isolated mobile game UI asset on a plain flat light grey background, nothing else in the image. Same painted fantasy style and palette as the attached reference (dark purple stone, ornate gold trims, warm glow). An empty vertical hero card frame for a shop: rounded rectangle, ornate SILVER-GREY metal border, inner area a soft grey-blue gradient with subtle magic glow, a small empty dark plate at the bottom for a name, fills 90% of image. No text, no letters, no numbers, no characters."
+  },
+  {
+   "id": "ui_card_green",
+   "aspect": "3:4",
+   "refs": [
+    "art/ref/battle_ref.jpg",
+    "art/ref/arena_style.png"
+   ],
+   "prompt": "Isolated mobile game UI asset on a plain flat light grey background, nothing else in the image. Same painted fantasy style and palette as the attached reference (dark purple stone, ornate gold trims, warm glow). An empty vertical hero card frame for a shop: rounded rectangle, ornate EMERALD GREEN and gold border, inner area a soft green gradient with subtle magic glow, a small empty dark plate at the bottom for a name, fills 90% of image. No text, no letters, no numbers, no characters."
+  },
+  {
+   "id": "ui_card_blue",
+   "aspect": "3:4",
+   "refs": [
+    "art/ref/battle_ref.jpg",
+    "art/ref/arena_style.png"
+   ],
+   "prompt": "Isolated mobile game UI asset on a plain flat light grey background, nothing else in the image. Same painted fantasy style and palette as the attached reference (dark purple stone, ornate gold trims, warm glow). An empty vertical hero card frame for a shop: rounded rectangle, ornate SAPPHIRE BLUE and gold border, inner area a soft blue gradient with subtle magic glow, a small empty dark plate at the bottom for a name, fills 90% of image. No text, no letters, no numbers, no characters."
+  },
+  {
+   "id": "ui_card_purple",
+   "aspect": "3:4",
+   "refs": [
+    "art/ref/battle_ref.jpg",
+    "art/ref/arena_style.png"
+   ],
+   "prompt": "Isolated mobile game UI asset on a plain flat light grey background, nothing else in the image. Same painted fantasy style and palette as the attached reference (dark purple stone, ornate gold trims, warm glow). An empty vertical hero card frame for a shop: rounded rectangle, ornate AMETHYST PURPLE and gold border, inner area a soft purple gradient with subtle magic glow, a small empty dark plate at the bottom for a name, fills 90% of image. No text, no letters, no numbers, no characters."
+  },
+  {
+   "id": "ui_card_gold",
+   "aspect": "3:4",
+   "refs": [
+    "art/ref/battle_ref.jpg",
+    "art/ref/arena_style.png"
+   ],
+   "prompt": "Isolated mobile game UI asset on a plain flat light grey background, nothing else in the image. Same painted fantasy style and palette as the attached reference (dark purple stone, ornate gold trims, warm glow). An empty vertical hero card frame for a shop: rounded rectangle, ornate shining GOLD border with small sun gems, inner area a warm golden gradient with glow, a small empty dark plate at the bottom for a name, fills 90% of image. No text, no letters, no numbers, no characters."
+  },
+  {
+   "id": "ui_btn_refresh",
+   "aspect": "1:1",
+   "refs": [
+    "art/ref/battle_ref.jpg",
+    "art/ref/arena_style.png"
+   ],
+   "prompt": "Isolated mobile game UI asset on a plain flat light grey background, nothing else in the image. Same painted fantasy style and palette as the attached reference (dark purple stone, ornate gold trims, warm glow). A round ornate gold button with a dark blue center and two curved glowing arrows forming a refresh circle, fills 80%. No text, no letters, no numbers, no characters."
+  },
+  {
+   "id": "ui_btn_lock",
+   "aspect": "1:1",
+   "refs": [
+    "art/ref/battle_ref.jpg",
+    "art/ref/arena_style.png"
+   ],
+   "prompt": "Isolated mobile game UI asset on a plain flat light grey background, nothing else in the image. Same painted fantasy style and palette as the attached reference (dark purple stone, ornate gold trims, warm glow). A small round dark stone button with gold rim and a golden padlock symbol in the center, fills 80%. No text, no letters, no numbers, no characters."
+  },
+  {
+   "id": "ui_btn_xp",
+   "aspect": "16:9",
+   "refs": [
+    "art/ref/battle_ref.jpg",
+    "art/ref/arena_style.png"
+   ],
+   "prompt": "Isolated mobile game UI asset on a plain flat light grey background, nothing else in the image. Same painted fantasy style and palette as the attached reference (dark purple stone, ornate gold trims, warm glow). A wide rounded rectangular purple magic button with gold rim, on its left side a glowing violet star emblem, the rest of the button empty, fills 90% width. No text, no letters, no numbers, no characters."
+  },
+  {
+   "id": "ui_btn_fight",
+   "aspect": "16:9",
+   "refs": [
+    "art/ref/battle_ref.jpg",
+    "art/ref/arena_style.png"
+   ],
+   "prompt": "Isolated mobile game UI asset on a plain flat light grey background, nothing else in the image. Same painted fantasy style and palette as the attached reference (dark purple stone, ornate gold trims, warm glow). A wide rounded rectangular glossy GOLD main action button with ornate ends and two small crossed swords on the left end, the center left empty for a label, fills 92% width. No text, no letters, no numbers, no characters."
+  },
+  {
+   "id": "ui_coin_plate",
+   "aspect": "16:9",
+   "refs": [
+    "art/ref/battle_ref.jpg",
+    "art/ref/arena_style.png"
+   ],
+   "prompt": "Isolated mobile game UI asset on a plain flat light grey background, nothing else in the image. Same painted fantasy style and palette as the attached reference (dark purple stone, ornate gold trims, warm glow). A small horizontal dark rounded plate with gold rim and a big shiny gold coin on the left side, the rest empty, fills 90% width. No text, no letters, no numbers, no characters."
+  },
+  {
+   "id": "ui_reward_banner",
+   "aspect": "1:1",
+   "refs": [
+    "art/ref/battle_ref.jpg",
+    "art/ref/arena_style.png"
+   ],
+   "prompt": "Isolated mobile game UI asset on a plain flat light grey background, nothing else in the image. Same painted fantasy style and palette as the attached reference (dark purple stone, ornate gold trims, warm glow). A celebration reward popup art: an ornate gold-and-purple banner ribbon at the top, below it a big pile of shiny gold coins spilling from an open small treasure chest, sparkles, magic glow, the middle area free for text, centered. No text, no letters, no numbers, no characters."
+  },
+  {
+   "id": "ui_level_badge",
+   "aspect": "1:1",
+   "refs": [
+    "art/ref/battle_ref.jpg",
+    "art/ref/arena_style.png"
+   ],
+   "prompt": "Isolated mobile game UI asset on a plain flat light grey background, nothing else in the image. Same painted fantasy style and palette as the attached reference (dark purple stone, ornate gold trims, warm glow). A round ornate gold badge with a dark purple center (empty, for a number), small wings on the sides, fills 70%. No text, no letters, no numbers, no characters."
+  }
+ ]
+}
