@@ -1,0 +1,22 @@
+{
+ "model": "gpt-image-2-image-to-image",
+ "res": "2K",
+ "items": [
+  {
+   "id": "block76",
+   "aspect": "3:4",
+   "prompt": "Game asset for a vertical mobile auto-battler, 3:4 image, painted fantasy mobile-game art style exactly like the attached image (warm torches, stone, gold trims, rich colors), camera from above at about 45 degrees, same perspective as the attached image.\nLAYOUT FROM TOP TO BOTTOM (percent of image height):\n- 0%-6%: the top of a low ancient stone wall with two fire braziers at the left and right ends (this edge will be blended with a sky image above).\n- 6%-52%: a stone game board that fills the full image width (near edge touching the left and right image edges, far edge slightly narrower), thin gold border, four fire braziers on its four corners.\n- 53%-63%: a stone ledge directly under the board with exactly 8 identical empty round stone pedestals in one straight row (bench), evenly spaced across the width.\n- 63%-100%: plain flat dark stone floor with subtle large flagstones, no objects (UI panels will be placed there).\nTHE BOARD GRID MUST BE EXACT. COUNT CAREFULLY:\n- EXACTLY 7 columns of tiles from left to right (1,2,3,4,5,6,7).\n- EXACTLY 6 rows of tiles from far to near (1,2,3,4,5,6), each row the same depth (near rows only slightly bigger because of perspective).\n- 42 equal square stone tiles, clear straight grout lines.\n- Far 3 rows: warm reddish-brown stone. Near 3 rows: cool blue-grey stone. A thin glowing golden rune line between row 3 and row 4.\nNo sky, no characters, no units, no text, no letters, no numbers, no UI.",
+   "refs": [
+    "art/layers/arena_76.png"
+   ]
+  },
+  {
+   "id": "scenery",
+   "aspect": "9:16",
+   "prompt": "Vertical 9:16 background scenery for a mobile game, painted fantasy mobile-game art style exactly like the attached image: a majestic temple of the gods with white columns and gold statues, a huge glowing blue swirling portal in the center, two hanging banners (blue and red), glowing waterfalls, purple magical trees on both sides, floating castle towers in the distance, dusk sky with purple and golden clouds at the top.\nThe bottom 12% of the image is the top of a low ancient stone wall with two fire braziers at the left and right ends, viewed from above at about 45 degrees (it continues into a game arena below, not shown).\nThe upper part (sky) should be calm and slightly darker, so white interface text on top stays readable. No characters, no text, no UI.",
+   "refs": [
+    "art/layers/arena_76.png"
+   ]
+  }
+ ]
+}
