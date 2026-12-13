@@ -1,0 +1,12 @@
+lg_bronze: ok 4.0 cr 12ms
+lg_gold: ok 4.0 cr 17ms
+lg_flame: ok 4.0 cr 13ms
+lg_prince: ok 4.0 cr 12ms
+foe_a: ok 6.0 cr 30ms
+foe_b: ok 6.0 cr 30ms
+foe_c: ok 6.0 cr 29ms
+foe_d: ok 6.0 cr 31ms
+bg_duel: ok 6.0 cr 31ms
+lg_silver: ok 4.0 cr 18ms
+hall_arena: ok 6.0 cr 49ms
+balance: {"code": 200, "msg": "success", "data": 672.0}
