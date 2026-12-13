@@ -1,0 +1,14 @@
+{
+ "model": "nano-banana-3",
+ "res": "2K",
+ "refs": [
+  "art/layers/scenery.png"
+ ],
+ "items": [
+  {
+   "id": "bg_shop",
+   "aspect": "9:16",
+   "prompt": "Vertical mobile game background, painted fantasy style matching the attached reference (deep purple night, warm gold light, soft magical glow). The CENTER and LOWER TWO THIRDS of the image are calm, darker and low-detail because UI cards will be placed on top; most detail and light at the top quarter and on the far left and right edges. No people, no characters, no creatures, no text, no letters, no numbers, no logos, no UI. Scene: a magical MERCHANT HALL seen straight on from the front: a big carved wooden counter far in the back under a striped purple and gold tent canopy, shelves with glowing potion bottles, scrolls and crystals on both sides, hanging golden lanterns and small floating magic orbs, open chests with coins and blue gems on the sides, polished dark floor."
+  }
+ ]
+}
