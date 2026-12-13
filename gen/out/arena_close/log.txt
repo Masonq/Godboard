@@ -1,0 +1,2 @@
+arena_close: ok 6.0 cr 41ms
+balance: {"code": 200, "msg": "success", "data": 596.4}
