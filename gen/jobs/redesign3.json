@@ -1,0 +1,48 @@
+{
+ "model": "nano-banana-3",
+ "res": "1K",
+ "aspect": "1:1",
+ "refs": [
+  "art/src/anubis.png",
+  "art/src/odin.png",
+  "art/src/oni.png"
+ ],
+ "items": [
+  {
+   "id": "koschei_a",
+   "prompt": "Use the attached images ONLY as the exact art-style reference: same chibi proportions (big head, short body), same painterly mobile-game rendering, same soft lighting, plain light grey background, same character scale and framing. Draw a new character: Koschei the Deathless, a chibi Slavic undead sorcerer-king: gaunt pale-grey skin, glowing green eyes, long thin silver beard, tall spiked iron crown, ornate black-and-gold armor with dark green fur mantle, holding a long golden needle-staff with a glowing green egg-shaped gem. Full body, standing battle pose, front 3/4 view facing the viewer, whole character visible incl. feet and weapon, generous margins, about 60% of image height, centered. No text."
+  },
+  {
+   "id": "koschei_b",
+   "prompt": "Use the attached images ONLY as the exact art-style reference: same chibi proportions (big head, short body), same painterly mobile-game rendering, same soft lighting, plain light grey background, same character scale and framing. Draw a new character: Koschei the Deathless, a chibi Slavic lich knight: skull-like face with glowing green eyes, black iron crown, heavy dark armor with gold trim and chains, tattered emerald cape, a curved sword in one hand and a small glowing green egg in the other. Full body, standing battle pose, front 3/4 view facing the viewer, whole character visible incl. feet and weapon, generous margins, about 60% of image height, centered. No text."
+  },
+  {
+   "id": "koschei_c",
+   "prompt": "Use the attached images ONLY as the exact art-style reference: same chibi proportions (big head, short body), same painterly mobile-game rendering, same soft lighting, plain light grey background, same character scale and framing. Draw a new character: Koschei the Deathless, a chibi Slavic dark tsar: thin bony old man with hollow cheeks, huge white moustache, fur-trimmed dark purple tsar robe with gold embroidery, ornate crown, green soul flames swirling around a skeletal hand, holding a scepter. Full body, standing battle pose, front 3/4 view facing the viewer, whole character visible incl. feet and weapon, generous margins, about 60% of image height, centered. No text."
+  },
+  {
+   "id": "tengu_a",
+   "prompt": "Use the attached images ONLY as the exact art-style reference: same chibi proportions (big head, short body), same painterly mobile-game rendering, same soft lighting, plain light grey background, same character scale and framing. Draw a new character: Karasu-tengu, a chibi Japanese crow warrior: black crow head with sharp yellow beak, black feathered wings, dark blue samurai armor, small black tokin cap, holding a katana, feathers drifting. Full body, standing battle pose, front 3/4 view facing the viewer, whole character visible incl. feet and weapon, generous margins, about 60% of image height, centered. No text."
+  },
+  {
+   "id": "tengu_b",
+   "prompt": "Use the attached images ONLY as the exact art-style reference: same chibi proportions (big head, short body), same painterly mobile-game rendering, same soft lighting, plain light grey background, same character scale and framing. Draw a new character: Tengu, a chibi Japanese mountain spirit warrior: young fierce face wearing a red long-nosed tengu MASK pushed up on the forehead, big black wings, white and indigo monk robe with pompoms, holding a large feather fan that makes a swirling wind. Full body, standing battle pose, front 3/4 view facing the viewer, whole character visible incl. feet and weapon, generous margins, about 60% of image height, centered. No text."
+  },
+  {
+   "id": "tengu_c",
+   "prompt": "Use the attached images ONLY as the exact art-style reference: same chibi proportions (big head, short body), same painterly mobile-game rendering, same soft lighting, plain light grey background, same character scale and framing. Draw a new character: Karasu-tengu, a chibi Japanese crow ninja: crow head with beak, black wings, black and crimson ninja outfit with scarf, holding a shakujo staff with rings, wind gusts around. Full body, standing battle pose, front 3/4 view facing the viewer, whole character visible incl. feet and weapon, generous margins, about 60% of image height, centered. No text."
+  },
+  {
+   "id": "set_a",
+   "prompt": "Use the attached images ONLY as the exact art-style reference: same chibi proportions (big head, short body), same painterly mobile-game rendering, same soft lighting, plain light grey background, same character scale and framing. Draw a new character: Set, a chibi Egyptian god of storms and chaos: black jackal-like Set-animal head with tall square-tipped ears and long curved snout, glowing red eyes, red and gold Egyptian armor, holding a khopesh sword and a was-sceptre, small swirling red sand around his feet. Full body, standing battle pose, front 3/4 view facing the viewer, whole character visible incl. feet and weapon, generous margins, about 60% of image height, centered. No text."
+  },
+  {
+   "id": "set_b",
+   "prompt": "Use the attached images ONLY as the exact art-style reference: same chibi proportions (big head, short body), same painterly mobile-game rendering, same soft lighting, plain light grey background, same character scale and framing. Draw a new character: Set, a chibi Egyptian god of the desert: dark-red Set-animal head with tall square ears, gold and black nemes headdress, black and gold armor plates, red cape, holding a large golden spear, sandstorm swirl behind him. Full body, standing battle pose, front 3/4 view facing the viewer, whole character visible incl. feet and weapon, generous margins, about 60% of image height, centered. No text."
+  },
+  {
+   "id": "set_c",
+   "prompt": "Use the attached images ONLY as the exact art-style reference: same chibi proportions (big head, short body), same painterly mobile-game rendering, same soft lighting, plain light grey background, same character scale and framing. Draw a new character: Set, a chibi Egyptian chaos warrior: grey-black Set-animal head with tall ears, red tattoo markings, bare muscular chest with gold collar, red-gold kilt, dual khopesh swords, thin red sand trails. Full body, standing battle pose, front 3/4 view facing the viewer, whole character visible incl. feet and weapon, generous margins, about 60% of image height, centered. No text."
+  }
+ ]
+}
