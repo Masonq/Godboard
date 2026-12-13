@@ -1,0 +1,8 @@
+med_red: ok 4.0 cr 13ms
+med_gold: ok 4.0 cr 13ms
+lvl_tag: ok 4.0 cr 12ms
+cf2_rare: ok 4.0 cr 26ms
+cf2_epic: ok 4.0 cr 24ms
+cf2_legend: ok 4.0 cr 26ms
+med_blue: ok 4.0 cr 22ms
+balance: {"code": 200, "msg": "success", "data": 956.0}
