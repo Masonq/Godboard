@@ -1,0 +1,5 @@
+rune_blade: ok 4.0 cr 25ms
+rune_seal: ok 4.0 cr 22ms
+rune_eye: ok 4.0 cr 24ms
+rune_fire: ok 4.0 cr 30ms
+balance: {"code": 200, "msg": "success", "data": 920.0}
