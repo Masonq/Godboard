@@ -1,0 +1,29 @@
+{
+ "model": "nano-banana-3",
+ "res": "2K",
+ "refs": [
+  "art/layers/scenery.png"
+ ],
+ "items": [
+  {
+   "id": "bg_profile",
+   "aspect": "9:16",
+   "prompt": "Vertical mobile game background, painted fantasy style matching the attached reference (deep purple night, warm gold light, soft magical glow). The CENTER and LOWER TWO THIRDS of the image are calm, darker and low-detail because UI panels will be placed on top; most detail and light at the top quarter and on the far left and right edges. No people, no characters, no creatures, no text, no letters, no numbers, no logos, no UI. Scene: a HALL OF GLORY seen straight on from the front: tall marble columns, golden laurel wreaths and empty golden trophy cups on high shelves, a big round golden emblem with laurel on the back wall, crimson and gold drapes, warm spotlight beams from high windows, polished dark floor."
+  },
+  {
+   "id": "bg_pass",
+   "aspect": "9:16",
+   "prompt": "Vertical mobile game background, painted fantasy style matching the attached reference (deep purple night, warm gold light, soft magical glow). The CENTER and LOWER TWO THIRDS of the image are calm, darker and low-detail because UI panels will be placed on top; most detail and light at the top quarter and on the far left and right edges. No people, no characters, no creatures, no text, no letters, no numbers, no logos, no UI. Scene: an ancient TREASURE VAULT seen straight on from the front: piles of gold coins and blue crystals on both sides, ornate closed treasure chests on the sides, golden archway with a big round vault door far in the back glowing softly, hanging golden lanterns, sparkling gold dust in the air."
+  },
+  {
+   "id": "bg_quests",
+   "aspect": "9:16",
+   "prompt": "Vertical mobile game background, painted fantasy style matching the attached reference (deep purple night, warm gold light, soft magical glow). The CENTER and LOWER TWO THIRDS of the image are calm, darker and low-detail because UI panels will be placed on top; most detail and light at the top quarter and on the far left and right edges. No people, no characters, no creatures, no text, no letters, no numbers, no logos, no UI. Scene: a commander's WAR ROOM seen straight on from the front: tall stone walls with old parchment maps and pinned scrolls, a few hanging banners, wooden shelves with scrolls and quills, warm candle light on the sides, a big arched window with night sky at the top, dark wooden floor."
+  },
+  {
+   "id": "bg_end",
+   "aspect": "9:16",
+   "prompt": "Vertical mobile game background, painted fantasy style matching the attached reference (deep purple night, warm gold light, soft magical glow). The CENTER and LOWER TWO THIRDS of the image are calm, darker and low-detail because UI panels will be placed on top; most detail and light at the top quarter and on the far left and right edges. No people, no characters, no creatures, no text, no letters, no numbers, no logos, no UI. Scene: an open-air VICTORY ARENA at dusk seen from the center: tall golden gates in the back with light shining through, fireworks and golden confetti high in the purple sky, banners on both sides, a stone podium area in the lower middle that is softly lit and empty."
+  }
+ ]
+}
