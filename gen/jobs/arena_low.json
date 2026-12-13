@@ -1,0 +1,15 @@
+{
+ "model": "gpt-image-2-image-to-image",
+ "res": "2K",
+ "aspect": "9:16",
+ "items": [
+  {
+   "id": "arena_low",
+   "n": 1,
+   "prompt": "Recreate the attached game arena image in the same painted fantasy mobile-game style, same temple, glowing blue portal, banners, purple trees, waterfalls, stone walls and fire braziers, same camera angle \u2014 but with a NEW VERTICAL COMPOSITION for a phone screen 9:16:\n- Top 0%-46% of the image: sky, the temple of the gods, the glowing portal, banners, trees, waterfalls (scenery only).\n- From 46% to 84% of the image height: the stone game board, filling the full image width (near edge almost touching the left and right image edges, far edge slightly narrower).\n- From 84% to 94%: a stone ledge directly under the board with exactly 8 empty round stone pedestals in one straight row (bench).\n- Bottom 94%-100%: a thin strip of dark stone floor.\nTHE BOARD GRID MUST BE EXACT. COUNT CAREFULLY:\n- EXACTLY 7 columns of tiles from left to right (1,2,3,4,5,6,7).\n- EXACTLY 6 rows of tiles from far to near (1,2,3,4,5,6).\n- 42 equal large square stone tiles with clear straight grout lines.\n- Far 3 rows: warm reddish-brown stone. Near 3 rows: cool blue-grey stone. A thin glowing golden rune line between row 3 and row 4.\n- Thin gold border around the board; the four corners of the board sit under four stone fire braziers.\nNo characters, no units, no text, no letters, no numbers, no UI.",
+   "refs": [
+    "art/layers/arena_76.png"
+   ]
+  }
+ ]
+}
