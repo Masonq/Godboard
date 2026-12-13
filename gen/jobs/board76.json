@@ -1,0 +1,15 @@
+{
+ "model": "nano-banana-3",
+ "res": "2K",
+ "aspect": "4:3",
+ "items": [
+  {
+   "id": "board76",
+   "n": 3,
+   "prompt": "Painted fantasy game board texture, perfectly flat TOP-DOWN orthographic view (camera straight above, no perspective), filling the whole image edge to edge. Exactly 7 columns and exactly 6 rows of equal large square stone tiles separated by thin dark grout lines, perfectly straight grid. Top 3 rows: warm reddish-brown stone. Bottom 3 rows: cool blue-grey stone. Between row 3 and row 4 a thin glowing golden rune line across the full width. Light cracks, a little moss, soft painted texture in the same style and colors as the attached reference. Thin gold edge around the border. No characters, no text, no objects.",
+   "refs": [
+    "art/ref/arena_liked.png"
+   ]
+  }
+ ]
+}
