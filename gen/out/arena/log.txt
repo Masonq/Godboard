@@ -1,0 +1,4 @@
+arena_temple: ok 6.0 cr 29ms
+arena_forest: ok 6.0 cr 32ms
+arena_olymp: ok 6.0 cr 44ms
+balance: {"code": 200, "msg": "success", "data": 866.4}
