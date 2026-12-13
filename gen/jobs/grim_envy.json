@@ -1,0 +1,123 @@
+{
+ "model": "nano-banana-3",
+ "items": [
+  {
+   "id": "boss_vepar",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the first attached reference image exactly, but it is a DIFFERENT character. No text, no letters, no logos, no watermark, no border. Full-body character illustration of VEPAR, the sea duke of hell: a tall drowned mermaid-like demon woman-warrior with pale blue-grey skin, long wet black hair with seaweed, glowing teal eyes, fish-fin ears, wearing rusted barnacle-covered bronze armour with shells, water dripping from her, holding a rusty ship anchor on a chain and a trident, sea foam swirling around her legs, palette of teal, dark green, rust and gold. Standing pose, slightly turned 3/4 toward the viewer, menacing. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "boss_focalor",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the first attached reference image exactly, but it is a DIFFERENT character. No text, no letters, no logos, no watermark, no border. Full-body character illustration of FOCALOR, the storm duke of hell: a gaunt demon man with large grey GRIFFIN wings, a storm-torn dark navy coat and black armour, wild white hair blown by wind, glowing pale blue eyes, holding a staff crackling with blue lightning, rain and small lightning arcs around him, palette of dark navy, steel grey, electric blue and a little gold. Standing pose, slightly turned 3/4 toward the viewer, menacing. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "boss_forneus",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the first attached reference image exactly, but it is a DIFFERENT character. No text, no letters, no logos, no watermark, no border. Full-body character illustration of FORNEUS, the marquis of the deep: a monstrous upright sea demon with the head of a SHARK-like sea monster with rows of teeth and small glowing green eyes, dark green and black scaly skin, fins on his arms and back, wearing ornate golden armour encrusted with green gems and pearls, a long dark green cape, holding a jagged coral spear, palette of dark green, black, gold and emerald. Standing pose, slightly turned 3/4 toward the viewer, menacing. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "boss_leviathan",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png",
+    "gen/ref/grim/promo_envy_ref.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the first attached reference image exactly, but it is a DIFFERENT character. No text, no letters, no logos, no watermark, no border. Full-body character illustration of LEVIATHAN, demon prince of Envy, looking exactly like the sea serpent in the second attached image (dark green and black scales, spiky dragon-serpent head with horns and fins, a gold crown of jagged coral and bone, glowing jealous green eyes) but as an upright towering serpent-king with a humanoid muscular scaled torso and clawed arms, a long coiled serpent tail instead of legs, golden jewelled bracers and chains of gold coins, water streaming off him. Standing pose, slightly turned 3/4 toward the viewer, menacing. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "hall_vepar",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/layout_hall.png"
+   ],
+   "prompt": "Redraw the attached vertical game background as a NEW painting with a DIFFERENT subject: keep only the same composition, perspective, camera height and layout (a deep hall seen from the front, the central floor area stays open, the lower part stays simple and dark because a demon and an altar are drawn over it). Do not copy the objects of the attached image. Subject: the flooded hold of a giant sunken galleon turned into a gothic hall: wooden ribs and masts, barnacles, seaweed, shallow water on the floor reflecting teal light, old lanterns, anchors and chains hanging. Premium dark gothic fantasy painting, rich painterly detail, candlelight and eerie glow, deep shadows, atmospheric haze. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters."
+  },
+  {
+   "id": "hall_focalor",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/layout_hall.png"
+   ],
+   "prompt": "Redraw the attached vertical game background as a NEW painting with a DIFFERENT subject: keep only the same composition, perspective, camera height and layout (a deep hall seen from the front, the central floor area stays open, the lower part stays simple and dark because a demon and an altar are drawn over it). Do not copy the objects of the attached image. Subject: a storm-wrecked gothic cathedral open to a raging night sky: broken roof, lightning bolts in dark storm clouds, rain falling through, wet stone floor reflecting blue lightning, torn banners blowing. Premium dark gothic fantasy painting, rich painterly detail, candlelight and eerie glow, deep shadows, atmospheric haze. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters."
+  },
+  {
+   "id": "hall_forneus",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/layout_hall.png"
+   ],
+   "prompt": "Redraw the attached vertical game background as a NEW painting with a DIFFERENT subject: keep only the same composition, perspective, camera height and layout (a deep hall seen from the front, the central floor area stays open, the lower part stays simple and dark because a demon and an altar are drawn over it). Do not copy the objects of the attached image. Subject: a dark underwater-like coral cathedral: pillars overgrown with green and red coral and sea anemones, pearls and gold scattered, glowing green bioluminescent light, bubbles, a giant clam shell altar in the distance. Premium dark gothic fantasy painting, rich painterly detail, candlelight and eerie glow, deep shadows, atmospheric haze. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters."
+  },
+  {
+   "id": "hall_leviathan",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/layout_hall.png"
+   ],
+   "prompt": "Redraw the attached vertical game background as a NEW painting with a DIFFERENT subject: keep only the same composition, perspective, camera height and layout (a deep hall seen from the front, the central floor area stays open, the lower part stays simple and dark because a demon and an altar are drawn over it). Do not copy the objects of the attached image. Subject: the abyss throne hall of the prince of Envy: a vast drowned cathedral at the bottom of the sea, a huge throne of coral and gold far away, enormous broken pillars, cold green light from above, piles of treasure under the water, glowing green eyes-like lights in the dark. Premium dark gothic fantasy painting, rich painterly detail, candlelight and eerie glow, deep shadows, atmospheric haze. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters."
+  },
+  {
+   "id": "card_drown",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: dark water rising in a cathedral, ghostly pale hands reaching up from black water, a skull sinking under a pale crescent moon reflection."
+  },
+  {
+   "id": "card_mirror",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: a tall ornate gothic mirror in a silver frame with an eye engraved at the top, its glass glowing and reflecting a shining protective seal, light beams."
+  },
+  {
+   "id": "card_abyss",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: two huge blades crossing over a skull, slashing out of a dark green abyss whirlpool, water and sparks flying."
+  },
+  {
+   "id": "card_envycrown",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: a jagged gold crown of coral and bone floating above dark water, green jealous eyes glowing behind it in the darkness, a dagger and a crescent moon in the crown."
+  },
+  {
+   "id": "promo_lust",
+   "aspect": "16:9",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/promo_mammon.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep the same wide banner format, composition style and colour richness, but with a NEW subject. Sharp crisp details, dramatic lighting, deep shadows, painterly yet clean. Fill the whole image edge to edge, no border. No text, no letters. The subject: wide promo banner: ASMODEUS, the demon prince of Lust: a seductive yet terrifying demon king with three heads (a bull, a handsome man with a cruel smile and a ram), great dark wings, a crown of gold and rubies, rich crimson and purple silks, in a decadent palace hall of velvet curtains, roses and burning incense, palette of crimson, magenta, purple and gold. Tasteful, fully clothed, no nudity."
+  }
+ ]
+}
