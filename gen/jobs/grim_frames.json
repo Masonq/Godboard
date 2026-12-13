@@ -1,0 +1,22 @@
+{
+ "model": "nano-banana-3",
+ "res": "1K",
+ "items": [
+  {
+   "id": "frame_strike45",
+   "aspect": "4:5",
+   "refs": [
+    "gen/out/grim_pilot/frame_strike.png"
+   ],
+   "prompt": "Game UI asset, front view, perfectly symmetrical: an ornate vertical playing-card FRAME for a dark gothic fantasy card game, proportions exactly 4:5 (width:height). Thin elegant border (about 5% of the width) of blackened iron with antique gold gothic filigree and tiny skulls in the four corners; at the top center a small round gold socket holding a polished blood-red gem (the cost number will be printed on it later); at the bottom an ornate gold-trimmed dark nameplate banner spanning about 80% of the width, overlapping the bottom border (left empty for the card title); a faint crimson inner glow along the inner edge. The ENTIRE inside window of the frame is filled with perfectly flat solid pure green #00FF00, and everything outside the frame is also perfectly flat solid pure green #00FF00. Same design language as the attached reference frame. Crisp clean edges, high detail metal and gold, no text, no letters, no picture inside, no shadow."
+  },
+  {
+   "id": "frame_trick45",
+   "aspect": "4:5",
+   "refs": [
+    "gen/out/grim_pilot/frame_strike.png"
+   ],
+   "prompt": "Game UI asset, front view, perfectly symmetrical: an ornate vertical playing-card FRAME for a dark gothic fantasy card game, proportions exactly 4:5 (width:height). Thin elegant border (about 5% of the width) of blackened iron with antique gold gothic filigree and tiny skulls in the four corners; at the top center a small round gold socket holding a polished deep sapphire-blue gem (the cost number will be printed on it later); at the bottom an ornate gold-trimmed dark nameplate banner spanning about 80% of the width, overlapping the bottom border (left empty for the card title); a faint cold blue inner glow along the inner edge. The ENTIRE inside window of the frame is filled with perfectly flat solid pure green #00FF00, and everything outside the frame is also perfectly flat solid pure green #00FF00. Same design language as the attached reference frame. Crisp clean edges, high detail metal and gold, no text, no letters, no picture inside, no shadow."
+  }
+ ]
+}
