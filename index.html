@@ -26,13 +26,13 @@ html,body{height:100%;background:#0a0716;overflow:hidden;font-family:M,system-ui
 #syn span{font-size:10px;font-weight:900}
 .off img{filter:grayscale(1) brightness(.75);opacity:.8}.off span{color:#aab}
 #shop{left:0;width:390px;transition:transform .28s ease, opacity .28s;}
-#shop.hide{transform:translateY(30px);opacity:0;pointer-events:none}
+#shop.hide{transform:translateY(30px);opacity:0}#shop>*{pointer-events:auto}#shop.hide>*{pointer-events:none}
 #rw{inset:0;display:flex;flex-direction:column;align-items:center;transition:opacity .3s}
 #rw.hide{opacity:0;pointer-events:none}
 .row{display:flex;justify-content:space-between;width:172px;font-size:11.5px;font-weight:700;margin:3px 0}
 </style></head><body><div id="wrap"><div id="st"></div></div>
 <script>
-const L={"units": [{"n": "koschei", "x": 180.44121213376985, "y": 352.74711864406777, "s": 63.16982615722514, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 1}, {"n": "set", "x": 86.4175094277071, "y": 368.2766101694915, "s": 66.43322696945836, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 1}, {"n": "medusa", "x": 241.85012307819815, "y": 368.2766101694915, "s": 66.43322696945836, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 2}, {"n": "minotaur", "x": 146.00672205876256, "y": 385.7803389830508, "s": 70.06958787451825, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 1}, {"n": "jorogumo", "x": 310.0521118063901, "y": 385.7803389830508, "s": 70.06958787451825, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 1}, {"n": "ares", "x": 212.57592619452154, "y": 405.1084745762712, "s": 74.1255288840081, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 2}, {"n": "thor", "x": 176.79487671459947, "y": 426.8515254237288, "s": 78.6476700095313, "back": true, "flip": false, "hp": 0.9, "own": true, "st": 2}, {"n": "athena", "x": 250.49672578840494, "y": 426.8515254237288, "s": 78.6476700095313, "back": true, "flip": true, "hp": 0.9, "own": true, "st": 1}, {"n": "raijin", "x": 97.05194148605528, "y": 451.40610169491526, "s": 83.77587128589781, "back": true, "flip": false, "hp": 0.9, "own": true, "st": 1}, {"n": "kitsune", "x": 214.85401848244996, "y": 451.40610169491526, "s": 83.77587128589781, "back": true, "flip": true, "hp": 0.9, "own": true, "st": 2}, {"n": "tengu", "x": 300.2147735278272, "y": 479.1511864406779, "s": 89.55675272471095, "back": true, "flip": true, "hp": 0.9, "own": true, "st": 1}, {"n": "anubis", "x": 172.65588703327668, "y": 510.9681355932203, "s": 96.17679437238407, "back": true, "flip": false, "hp": 0.9, "own": true, "st": 1}], "bench": [{"n": "loki", "x": 54.89894242068155, "y": 569.2486686788948, "s": 89.46678546268285}, {"n": "freya", "x": 96.42655699177438, "y": 569.2486686788948, "s": 89.46678546268285}, {"n": "oni", "x": 135.76850763807286, "y": 569.2486686788948, "s": 89.46678546268285}]};const V='1797140710';
+const L={"units": [{"n": "koschei", "x": 180.44121213376985, "y": 352.74711864406777, "s": 63.16982615722514, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 1}, {"n": "set", "x": 86.4175094277071, "y": 368.2766101694915, "s": 66.43322696945836, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 1}, {"n": "medusa", "x": 241.85012307819815, "y": 368.2766101694915, "s": 66.43322696945836, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 2}, {"n": "minotaur", "x": 146.00672205876256, "y": 385.7803389830508, "s": 70.06958787451825, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 1}, {"n": "jorogumo", "x": 310.0521118063901, "y": 385.7803389830508, "s": 70.06958787451825, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 1}, {"n": "ares", "x": 212.57592619452154, "y": 405.1084745762712, "s": 74.1255288840081, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 2}, {"n": "thor", "x": 176.79487671459947, "y": 426.8515254237288, "s": 78.6476700095313, "back": true, "flip": false, "hp": 0.9, "own": true, "st": 2}, {"n": "athena", "x": 250.49672578840494, "y": 426.8515254237288, "s": 78.6476700095313, "back": true, "flip": true, "hp": 0.9, "own": true, "st": 1}, {"n": "raijin", "x": 97.05194148605528, "y": 451.40610169491526, "s": 83.77587128589781, "back": true, "flip": false, "hp": 0.9, "own": true, "st": 1}, {"n": "kitsune", "x": 214.85401848244996, "y": 451.40610169491526, "s": 83.77587128589781, "back": true, "flip": true, "hp": 0.9, "own": true, "st": 2}, {"n": "tengu", "x": 300.2147735278272, "y": 479.1511864406779, "s": 89.55675272471095, "back": true, "flip": true, "hp": 0.9, "own": true, "st": 1}, {"n": "anubis", "x": 172.65588703327668, "y": 510.9681355932203, "s": 96.17679437238407, "back": true, "flip": false, "hp": 0.9, "own": true, "st": 1}], "bench": [{"n": "loki", "x": 54.89894242068155, "y": 569.2486686788948, "s": 89.46678546268285}, {"n": "freya", "x": 96.42655699177438, "y": 569.2486686788948, "s": 89.46678546268285}, {"n": "oni", "x": 135.76850763807286, "y": 569.2486686788948, "s": 89.46678546268285}]};const V='1797141153';
 const tg=window.Telegram&&Telegram.WebApp;try{tg.ready();tg.expand();tg.setHeaderColor&&tg.setHeaderColor('#0a0716');tg.setBackgroundColor&&tg.setBackgroundColor('#0a0716');tg.disableVerticalSwipes&&tg.disableVerticalSwipes()}catch(e){}
 const st=document.getElementById('st');
 const A=(p)=>p+'?v='+V;
@@ -97,7 +97,7 @@ const HEROES=[['valkyrie','Валькирия',1,'#d7dae2',['pan_asgard','cls_gu
 let shopOpen=false;
 function buildShop(){
  const PT=300,PB=PT+158;
- const sh=el('div','abs'+(shopOpen?'':' hide'),`top:0;left:0;width:390px;height:${H}px;pointer-events:${shopOpen?'auto':'none'}`);sh.id='shop';
+ const sh=el('div','abs'+(shopOpen?'':' hide'),`top:0;left:0;width:390px;height:${H}px;pointer-events:none`);sh.id='shop';
  sh.appendChild(el('div','abs',`left:0;top:${PT}px;width:390px;height:${PB-PT}px;clip-path:polygon(14px 0,376px 0,390px 100%,0 100%);background:rgba(30,34,62,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid #7882be`));
  sh.appendChild(el('div','abs',`left:0;top:${PB}px;width:390px;height:4px;background:#464e78`));
  HEROES.forEach(([h,nm,cost,col,tags,have],i)=>{
@@ -113,7 +113,8 @@ function buildShop(){
   sh.appendChild(d)});
  sh.appendChild(el('div','abs pill',`left:14px;top:${PT-34}px;width:86px;height:28px;border:1.2px solid #ffe08c;text-align:center;line-height:26px;font-weight:900;font-size:14px;padding-left:24px`,'34'));
  sh.appendChild(img('a/ui/i_coin.webp',`left:10px;top:${PT-37}px;width:34px`));
- sh.appendChild(el('div','abs t',`left:298px;top:${PT-36}px;font-size:9px;line-height:11px;display:flex;gap:4px;align-items:center`,'<img src="'+A('a/ui/i_book.webp')+'" style="width:26px">Библиотека<br>героев'));
+ const cx=el('div','abs btn',`left:350px;top:${PT+6}px;width:30px;height:30px;border-radius:50%;background:rgba(14,10,36,.9);border:1.5px solid #ffe08c;color:#fff;font-size:15px;font-weight:900;text-align:center;line-height:27px`,'✕');cx.onclick=()=>toggleShop(false);
+ sh.appendChild(el('div','abs t',`left:250px;top:${PT-36}px;font-size:9px;line-height:11px;display:flex;gap:4px;align-items:center`,'<img src="'+A('a/ui/i_book.webp')+'" style="width:26px">Библиотека<br>героев'));
  const lk=img('a/ui/ui_btn_lock.webp',`left:4px;top:${PB-30}px;width:42px`,'abs btn');lk.onclick=()=>lk.style.filter=lk.style.filter?'':'drop-shadow(0 0 6px #ffd65a)';sh.appendChild(lk);
  const rf=el('div','abs btn',`left:326px;top:${PB-34}px;width:60px;height:60px;border-radius:50%;background:radial-gradient(circle at 50% 30%,#ffe9a8,#f2ba3c 60%,#c98a1e);border:2px solid #ffe8a0;text-align:center`,
   '<img src="'+A('a/ui/i_refresh.webp')+'" style="width:32px;margin-top:6px"><div style="font-size:13px;font-weight:900;color:#462406;margin-top:-4px"><img src="'+A('a/ui/i_coin.webp')+'" style="width:15px;vertical-align:-3px"> 2</div>');
@@ -123,9 +124,9 @@ function buildShop(){
  const orow=el('div','abs pill btn',`left:52px;top:${OY}px;width:268px;height:26px;border-radius:13px;font-size:10.5px;font-weight:700;display:flex;align-items:center;padding-left:10px`,'<b style="font-weight:900;font-size:11.5px">Ур. 5</b>'+odds+'<span style="margin-left:auto;margin-right:10px">⌄</span>');
  orow.onclick=()=>toggleShop(false);sh.appendChild(orow);
  sh.appendChild(el('div','abs pill',`left:52px;top:${OY+29}px;width:268px;height:20px;border-radius:10px;font-size:8.5px;font-weight:700;color:#c8d0f0;text-align:center;line-height:20px;opacity:.85`,'Сейчас чаще всего выпадают герои за 1–2 монеты'));
- st.appendChild(sh);
+ sh.appendChild(cx);st.appendChild(sh);
 }
-function toggleShop(v){shopOpen=(v===undefined)?!shopOpen:v;const s=document.getElementById('shop');s.classList.toggle('hide',!shopOpen);s.style.pointerEvents=shopOpen?'auto':'none'}
+function toggleShop(v){shopOpen=(v===undefined)?!shopOpen:v;const s=document.getElementById('shop');s.classList.toggle('hide',!shopOpen)}
 let rwShown=false;
 function buildReward(){
  const r=el('div','abs'+(rwShown?' hide':''),`background:rgba(6,4,18,.7)`);r.id='rw';
