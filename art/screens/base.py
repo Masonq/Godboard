@@ -29,27 +29,27 @@ def unit(c,n,x,y,size,back,flip=False,hp=1.0,own=True,st=1,bar=True):
 ROWS_=6; COLS_=7
 def battle(dim=0.0,clean=False,bgonly=False,layout=None):
     c=Image.new('RGBA',(W,H),(0,0,0,255))
-    CX0,CX1=60,1380; SC=390/(CX1-CX0); OFF=178
-    src=Image.open(G+'layers/arena_76.png').convert('RGBA').crop((CX0,0,CX1,2560))
+    CX0,CX1=0,1440; SC=390/(CX1-CX0); OFF=60
+    src=Image.open(G+'layers/arena_low.png').convert('RGBA').crop((CX0,0,CX1,2560))
     bg=src.resize((W,int(src.height*W/src.width)),Image.LANCZOS)
     top=bg.crop((0,0,W,P(40))).resize((W,P(OFF)+P(40))).filter(ImageFilter.GaussianBlur(P(10))); c.alpha_composite(top,(0,0))
     yb=P(OFF)+bg.height-P(30); need=H-yb
     if need>0:
-        mir=bg.crop((0,bg.height-need,W,bg.height)).transpose(Image.FLIP_TOP_BOTTOM); c.alpha_composite(mir,(0,yb))
+        st_=bg.crop((0,bg.height-P(24),W,bg.height)).resize((W,need)).filter(ImageFilter.GaussianBlur(P(6))); c.alpha_composite(st_,(0,yb)); c.alpha_composite(Image.new('RGBA',(W,need),(8,5,20,150)),(0,yb))
     a=np.array(bg); n=a.shape[0]; ramp=np.clip(np.arange(n)/P(30),0,1)*np.clip((n-np.arange(n))/P(30),0,1); a[...,3]=(a[...,3]*ramp[:,None]).astype(np.uint8)
     c.alpha_composite(Image.fromarray(a),(0,P(OFF)))
     grad(c,0,OFF+40,(8,5,24),0.9,0.0)
     grad(c,700,844,(8,5,24),0.0,0.6)
     sx=lambda x:(x-CX0)*SC; sy=lambda y:y*SC+OFF
-    RY=[625,716,819,923,959,1074,1229,1415]
-    hw=lambda y: 428+0.25*(y-700)
+    RY=[874,1001,1147,1297,1341,1509,1710,1977]
+    hw=lambda y: 532+0.162*(y-950)
     def rb(row): return (RY[row],RY[row+1]) if row<3 else (RY[row+1],RY[row+2])
     def cell(col,row,fy=0.5):
-        y0,y1=rb(row); y=y0+(y1-y0)*fy; h=hw(y); x=721-h+2*h*(col+0.5)/7; return sx(x),sy(y)
+        y0,y1=rb(row); y=y0+(y1-y0)*fy; h=hw(y); x=722-h+2*h*(col+0.5)/7; return sx(x),sy(y)
     def cw(row):
         y0,y1=rb(row); return 2*hw((y0+y1)/2)/7*SC
     if clean: return c,cell,cw
-    PEDX=[262,400,534,662,790,918,1043,1171]; PEDY=1568
+    PEDX=[224,371,517,660,804,940,1080,1216]; PEDY=2143
     enemy=[('koschei',0,3,1),('set',0,0,1),('medusa',1,5,2),('minotaur',1,2,1),('ares',2,4,2),('jorogumo',2,6,1)]
     own=[('thor',3,2,2),('athena',3,4,1),('raijin',4,1,1),('kitsune',4,3,2),('tengu',4,6,1),('anubis',5,3,1)]
     if bgonly:
