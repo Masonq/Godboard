@@ -1,0 +1,25 @@
+{
+ "model": "nano-banana-3",
+ "res": "2K",
+ "aspect": "9:16",
+ "refs": [
+  "art/ref/battle_ref.jpg"
+ ],
+ "items": [
+  {
+   "id": "arena_temple",
+   "n": 1,
+   "prompt": "Use the attached screenshot ONLY as the art-style and composition reference (same painted fantasy mobile-game look, warm torches, rich colors, same camera angle from above at about 50 degrees). Create a clean BACKGROUND layer for a vertical mobile auto-battler: an ancient temple of the gods with marble columns, golden statues and blue magic portals in the distance arena seen from above, in the middle a large stone game board of 6 columns by 8 rows of square tiles in perspective (wider at bottom), the board fills the full width between y=14% and y=60% of the image, clear visible tile grid, a glowing golden rune line across the board middle separating two halves, ornate stone border around the board. Below the board a stone ledge with 8 empty round pedestals in a row (bench). Lower 35% of image: darker stone floor, calm and empty (UI will be placed there). ABSOLUTELY NO characters, no units, no text, no icons, no buttons, no UI elements. Symmetrical, centered."
+  },
+  {
+   "id": "arena_forest",
+   "n": 1,
+   "prompt": "Use the attached screenshot ONLY as the art-style and composition reference (same painted fantasy mobile-game look, warm torches, rich colors, same camera angle from above at about 50 degrees). Create a clean BACKGROUND layer for a vertical mobile auto-battler: an ancient overgrown jungle temple with waterfalls, ruins and purple crystals arena seen from above, in the middle a large stone game board of 6 columns by 8 rows of square tiles in perspective (wider at bottom), the board fills the full width between y=14% and y=60% of the image, clear visible tile grid, a glowing golden rune line across the board middle separating two halves, ornate stone border around the board. Below the board a stone ledge with 8 empty round pedestals in a row (bench). Lower 35% of image: darker stone floor, calm and empty (UI will be placed there). ABSOLUTELY NO characters, no units, no text, no icons, no buttons, no UI elements. Symmetrical, centered."
+  },
+  {
+   "id": "arena_olymp",
+   "n": 1,
+   "prompt": "Use the attached screenshot ONLY as the art-style and composition reference (same painted fantasy mobile-game look, warm torches, rich colors, same camera angle from above at about 50 degrees). Create a clean BACKGROUND layer for a vertical mobile auto-battler: an ancient cloud-top Olympus courtyard at sunset with marble and gold arena seen from above, in the middle a large stone game board of 6 columns by 8 rows of square tiles in perspective (wider at bottom), the board fills the full width between y=14% and y=60% of the image, clear visible tile grid, a glowing golden rune line across the board middle separating two halves, ornate stone border around the board. Below the board a stone ledge with 8 empty round pedestals in a row (bench). Lower 35% of image: darker stone floor, calm and empty (UI will be placed there). ABSOLUTELY NO characters, no units, no text, no icons, no buttons, no UI elements. Symmetrical, centered."
+  }
+ ]
+}
