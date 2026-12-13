@@ -1,0 +1,32 @@
+{
+ "model": "nano-banana-3",
+ "items": [
+  {
+   "id": "bg_bestiary",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/bg_lair_now.png"
+   ],
+   "prompt": "Vertical mobile game menu background for a premium dark gothic fantasy game, same painting style, rendering and quality as the attached image (rich painterly brushwork, crisp details, warm candlelight, crimson glow, deep shadows), but a DIFFERENT place. The middle of the image is calm and dark (lists of items are drawn over it), the interesting details are at the top and along the edges. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters. The place: the secret library of a demon hunter: tall dark bookshelves with ancient grimoires, chained tomes, an open giant grimoire on a lectern at the top with glowing sigils, jars with strange specimens, a demon skull with horns on a shelf, hanging parchment drawings of demons, candles and dripping wax, dust in candlelight."
+  },
+  {
+   "id": "bg_friends",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/bg_lair_now.png"
+   ],
+   "prompt": "Vertical mobile game menu background for a premium dark gothic fantasy game, same painting style, rendering and quality as the attached image (rich painterly brushwork, crisp details, warm candlelight, crimson glow, deep shadows), but a DIFFERENT place. The middle of the image is calm and dark (lists of items are drawn over it), the interesting details are at the top and along the edges. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters. The place: the hall of the hunters' brotherhood: a vaulted stone hall with a long dark oak table with goblets and candles, banners of the order with a dice-and-skull emblem hanging from the vault, weapons and shields on the walls, a big fireplace with warm fire, a round window with moonlight."
+  },
+  {
+   "id": "frame_beast",
+   "aspect": "3:4",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/cframe_rare_now.png"
+   ],
+   "prompt": "Game UI asset: an ornate gothic PORTRAIT FRAME for a demon bestiary, same style, materials and rendering as the attached card frame (dark worn iron and antique gold filigree, gothic arch on top, small skulls at the bottom corners), front view, perfectly symmetric. A tall arched window in the middle and a wide empty dark name plaque at the bottom. The arched window opening and everything outside the frame must be perfectly flat solid pure green #00FF00. No text, no letters, no picture inside the window."
+  }
+ ]
+}
