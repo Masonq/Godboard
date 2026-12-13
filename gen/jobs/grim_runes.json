@@ -1,0 +1,41 @@
+{
+ "model": "nano-banana-3",
+ "items": [
+  {
+   "id": "rune_blade",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_ui/face_blade.png"
+   ],
+   "prompt": "Game UI asset, front view: a single small RUNE EMBLEM icon for a dark gothic fantasy card game, used inside a round socket on a card, so it must read clearly at very small size: bold simple silhouette, thick shapes, strong contrast, a thin dark outline around it and a soft glow. Same symbol as on the attached die face. The emblem: a short curved dagger pointing up-right at a diagonal, polished silver-steel blade with a gold guard and hilt, a faint white-gold edge glint. Painterly but crisp, high detail metal, warm candlelight shading. The emblem fills about 80% of the image, centered, nothing cropped. Background is perfectly flat solid pure green #00FF00, no glow on the background, no drop shadow. No text, no letters."
+  },
+  {
+   "id": "rune_fire",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_ui/face_fire.png"
+   ],
+   "prompt": "Game UI asset, front view: a single small RUNE EMBLEM icon for a dark gothic fantasy card game, used inside a round socket on a card, so it must read clearly at very small size: bold simple silhouette, thick shapes, strong contrast, a thin dark outline around it and a soft glow. Same symbol as on the attached die face. The emblem: a single bold three-tongued flame of bright orange and yellow fire with a hot white core. Painterly but crisp, high detail metal, warm candlelight shading. The emblem fills about 80% of the image, centered, nothing cropped. Background is perfectly flat solid pure green #00FF00, no glow on the background, no drop shadow. No text, no letters."
+  },
+  {
+   "id": "rune_seal",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_ui/face_seal.png"
+   ],
+   "prompt": "Game UI asset, front view: a single small RUNE EMBLEM icon for a dark gothic fantasy card game, used inside a round socket on a card, so it must read clearly at very small size: bold simple silhouette, thick shapes, strong contrast, a thin dark outline around it and a soft glow. Same symbol as on the attached die face. The emblem: a pentagram star inside a circle, made of glowing icy-blue enamel set in a silver rim, cold blue light. Painterly but crisp, high detail metal, warm candlelight shading. The emblem fills about 80% of the image, centered, nothing cropped. Background is perfectly flat solid pure green #00FF00, no glow on the background, no drop shadow. No text, no letters."
+  },
+  {
+   "id": "rune_eye",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_ui/face_eye.png"
+   ],
+   "prompt": "Game UI asset, front view: a single small RUNE EMBLEM icon for a dark gothic fantasy card game, used inside a round socket on a card, so it must read clearly at very small size: bold simple silhouette, thick shapes, strong contrast, a thin dark outline around it and a soft glow. Same symbol as on the attached die face. The emblem: a single wide-open almond-shaped eye made of gold with a glowing amber iris and a dark slit pupil, gold lashes. Painterly but crisp, high detail metal, warm candlelight shading. The emblem fills about 80% of the image, centered, nothing cropped. Background is perfectly flat solid pure green #00FF00, no glow on the background, no drop shadow. No text, no letters."
+  }
+ ]
+}
