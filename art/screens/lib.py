@@ -61,4 +61,4 @@ def circle_img(c,path,x,y,d,zoom=2.3,oy=0.12,ring=GOLD,rw=2.5,bgcol=(40,50,95)):
 def pill(c,x,y,w,ic,val):
     paste(c,kit('k09'),x,y,w,38,fit=False); paste(c,icon(ic),x-6,y-4,38,38); text(c,val,x+32,y+9,14)
 def save(c,name):
-    out='/home/claude/myths/scr/'+name; c.convert('RGB').save(out,quality=92); return out
+    out=name if name.startswith('/') or name.startswith('.') else '/home/claude/godboard/art/screens/'+name; c.convert('RGB').save(out,quality=92); return out
