@@ -1,0 +1,25 @@
+cls_warrior: ok 4.0 cr 21ms
+cls_guardian: ok 4.0 cr 23ms
+cls_hunter: ok 4.0 cr 22ms
+cls_assassin: ok 4.0 cr 21ms
+cls_healer: ok 4.0 cr 20ms
+pan_olympus: ok 4.0 cr 22ms
+pan_asgard: ok 4.0 cr 21ms
+pan_slavic: ok 4.0 cr 22ms
+pan_japan: ok 4.0 cr 24ms
+cls_mage: ok 4.0 cr 45ms
+pan_egypt: ok 4.0 cr 39ms
+ui_shop_panel: ok 4.0 cr 42ms
+ui_card_grey: ok 4.0 cr 38ms
+ui_card_green: ok 4.0 cr 41ms
+ui_btn_refresh: ok 4.0 cr 49ms
+ui_btn_xp: ok 4.0 cr 38ms
+ui_coin_plate: ok 4.0 cr 34ms
+ui_reward_banner: ok 4.0 cr 36ms
+ui_level_badge: ok 4.0 cr 33ms
+ui_card_blue: ok 4.0 cr 244ms
+ui_card_purple: ok 4.0 cr 236ms
+ui_card_gold: ok 4.0 cr 233ms
+ui_btn_lock: ok 4.0 cr 279ms
+ui_btn_fight: ok 4.0 cr 486ms
+balance: {"code": 200, "msg": "success", "data": 734.4}
