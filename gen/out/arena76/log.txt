@@ -1,0 +1,4 @@
+arena_7x6_0: ok 6.0 cr 39ms
+arena_7x6_2: ok 6.0 cr 61ms
+arena_7x6_1: ok 6.0 cr 69ms
+balance: {"code": 200, "msg": "success", "data": 656.4}
