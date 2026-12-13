@@ -1,0 +1,5 @@
+arena_v3_0: ok 6.0 cr 37ms
+arena_v3_3: ok 6.0 cr 44ms
+arena_v3_2: ok 6.0 cr 62ms
+arena_v3_1: ok 6.0 cr 294ms
+balance: {"code": 200, "msg": "success", "data": 692.4}
