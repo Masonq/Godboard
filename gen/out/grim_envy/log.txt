@@ -1,0 +1,14 @@
+boss_vepar: ok 6.0 cr 33ms
+boss_forneus: ok 6.0 cr 30ms
+hall_vepar: ok 6.0 cr 28ms
+hall_focalor: ok 6.0 cr 29ms
+hall_forneus: ok 6.0 cr 27ms
+hall_leviathan: ok 6.0 cr 28ms
+card_drown: ok 4.0 cr 24ms
+card_mirror: ok 4.0 cr 25ms
+card_abyss: ok 4.0 cr 22ms
+card_envycrown: ok 4.0 cr 46ms
+promo_lust: ok 4.0 cr 41ms
+boss_focalor: ok 6.0 cr 50ms
+boss_leviathan: ok 6.0 cr 43ms
+balance: {"code": 200, "msg": "success", "data": 744.0}
