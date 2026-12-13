@@ -1,0 +1,50 @@
+{
+ "model": "nano-banana-3",
+ "items": [
+  {
+   "id": "cf4_common",
+   "aspect": "3:4",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_cf2a/cf2_common.png"
+   ],
+   "prompt": "Redraw the attached card FRAME with EXACTLY the same layout, geometry, proportions, materials and colours of every part (arched art window, name ribbon banner, rarity gem under the banner, top-left round socket ring, skulls in the bottom corners) and the same flat pure green #00FF00 inside the window, inside the top-left ring and around the card. The ONLY change: the bottom stone plaque is now PLAIN and smooth \u2014 remove the four round sockets from it completely, leave just the carved border of the plaque and an empty dark stone surface. No text, no letters, no numbers, no drop shadow."
+  },
+  {
+   "id": "cf4_rare",
+   "aspect": "3:4",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_cf2b/cf2_rare.png"
+   ],
+   "prompt": "Redraw the attached card FRAME with EXACTLY the same layout, geometry, proportions, materials and colours of every part (arched art window, name ribbon banner, rarity gem under the banner, top-left round socket ring, skulls in the bottom corners) and the same flat pure green #00FF00 inside the window, inside the top-left ring and around the card. The ONLY change: the bottom stone plaque is now PLAIN and smooth \u2014 remove the four round sockets from it completely, leave just the carved border of the plaque and an empty dark stone surface. No text, no letters, no numbers, no drop shadow."
+  },
+  {
+   "id": "cf4_epic",
+   "aspect": "3:4",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_cf2b/cf2_epic.png"
+   ],
+   "prompt": "Redraw the attached card FRAME with EXACTLY the same layout, geometry, proportions, materials and colours of every part (arched art window, name ribbon banner, rarity gem under the banner, top-left round socket ring, skulls in the bottom corners) and the same flat pure green #00FF00 inside the window, inside the top-left ring and around the card. The ONLY change: the bottom stone plaque is now PLAIN and smooth \u2014 remove the four round sockets from it completely, leave just the carved border of the plaque and an empty dark stone surface. No text, no letters, no numbers, no drop shadow."
+  },
+  {
+   "id": "cf4_legend",
+   "aspect": "3:4",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_cf2b/cf2_legend.png"
+   ],
+   "prompt": "Redraw the attached card FRAME with EXACTLY the same layout, geometry, proportions, materials and colours of every part (arched art window, name ribbon banner, rarity gem under the banner, top-left round socket ring, skulls in the bottom corners) and the same flat pure green #00FF00 inside the window, inside the top-left ring and around the card. The ONLY change: the bottom stone plaque is now PLAIN and smooth \u2014 remove the four round sockets from it completely, leave just the carved border of the plaque and an empty dark stone surface. No text, no letters, no numbers, no drop shadow."
+  },
+  {
+   "id": "rune_socket",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_cf2a/cf2_common.png"
+   ],
+   "prompt": "Game UI asset, front view: ONE single round empty rune SOCKET exactly like the round sockets on the bottom plaque of the attached card frame \u2014 a recessed dark stone circle with a thick antique bronze-gold ring rim with tiny engraved notches, empty inside. It fills about 90% of the image, centered. Background is perfectly flat solid pure green #00FF00. No text, no symbols, no drop shadow."
+  }
+ ]
+}
