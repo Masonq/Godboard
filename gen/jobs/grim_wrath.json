@@ -1,0 +1,113 @@
+{
+ "model": "nano-banana-3",
+ "items": [
+  {
+   "id": "boss_berith",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, palette of black, blood red, antique gold and ember orange, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the attached reference image exactly, but it is a DIFFERENT character. No text, no letters, no logos, no watermark, no border. Full-body character illustration of BERITH, the red duke of hell and demon of fury: a tall muscular demon knight in blood-red enamelled plate armour with gold trim, a burning crown of iron spikes on his head, glowing ember eyes and a furious snarling face with short horns, veins of molten lava cracking through his skin at the neck and hands, a red war cloak flowing, holding a huge flaming two-handed sword with the blade on fire. Standing pose, slightly turned 3/4 toward the viewer, menacing. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "boss_sabnock",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, palette of black, blood red, antique gold and ember orange, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the attached reference image exactly, but it is a DIFFERENT character. No text, no letters, no logos, no watermark, no border. Full-body character illustration of SABNOCK, the fortress-builder marquis of hell: a hulking armoured warrior with the head of a dark LION with a thick black mane, wearing heavy grey stone-like plate armour carved like castle walls and towers, a tall tower shield made of stone bricks and iron in one hand and a heavy war hammer in the other, cold yellow lion eyes, battle-scarred, solid and immovable. Standing pose, slightly turned 3/4 toward the viewer, menacing. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "boss_andras",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, palette of black, blood red, antique gold and ember orange, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the attached reference image exactly, but it is a DIFFERENT character. No text, no letters, no logos, no watermark, no border. Full-body character illustration of ANDRAS, the marquis of discord: a lean sinister demon with the head of a black RAVEN with a sharp beak and red glowing eyes, angelic black feathered wings, wearing dark thorny armour covered with sharp spikes and barbed thorns, riding nothing, holding a long thin bloody sabre in one hand and a thorny chain whip in the other, black feathers drifting around him. Standing pose, slightly turned 3/4 toward the viewer, menacing. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "boss_satan",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, palette of black, blood red, antique gold and ember orange, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the attached reference image exactly, but it is a DIFFERENT character. No text, no letters, no logos, no watermark, no border. Full-body character illustration of SATAN, demon prince of Wrath: a colossal terrifying red-skinned demon king with huge curved black ram horns, enormous tattered bat wings spread wide, a crown of black iron and fire, burning furious yellow eyes and a mouth full of fangs, wearing black spiked armour with molten cracks glowing orange, chains hanging from his arms, holding a giant black trident wreathed in hellfire, embers and sparks around him. Standing pose, slightly turned 3/4 toward the viewer, menacing. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "hall_berith",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/layout_hall.png"
+   ],
+   "prompt": "Redraw the attached vertical game background as a NEW painting with a DIFFERENT subject: keep only the same composition, perspective, camera height and layout (a deep hall seen from the front, the central floor area stays open, the lower part stays simple and dark because a demon and an altar are drawn over it). Do not copy the objects of the attached image. Subject: a hall of fury: a burning war hall with red banners on fire, racks of swords and axes, cracked floor with rivers of lava along the walls, braziers with tall flames, a glowing red gate in the distance. Premium dark gothic fantasy painting, rich painterly detail, warm candlelight and crimson glow, deep shadows, atmospheric haze. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters."
+  },
+  {
+   "id": "hall_sabnock",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/layout_hall.png"
+   ],
+   "prompt": "Redraw the attached vertical game background as a NEW painting with a DIFFERENT subject: keep only the same composition, perspective, camera height and layout (a deep hall seen from the front, the central floor area stays open, the lower part stays simple and dark because a demon and an altar are drawn over it). Do not copy the objects of the attached image. Subject: a fortress hall: massive grey stone walls and towers inside a huge castle keep, battlements, iron portcullis gate in the distance, siege chains, torches on the walls, heavy stone pillars. Premium dark gothic fantasy painting, rich painterly detail, warm candlelight and crimson glow, deep shadows, atmospheric haze. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters."
+  },
+  {
+   "id": "hall_andras",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/layout_hall.png"
+   ],
+   "prompt": "Redraw the attached vertical game background as a NEW painting with a DIFFERENT subject: keep only the same composition, perspective, camera height and layout (a deep hall seen from the front, the central floor area stays open, the lower part stays simple and dark because a demon and an altar are drawn over it). Do not copy the objects of the attached image. Subject: a hall of discord: a dark ruined cathedral overgrown with black thorns and briars, broken stained glass, black crows perched on broken pillars, black feathers falling, cold moonlight mixed with red candles. Premium dark gothic fantasy painting, rich painterly detail, warm candlelight and crimson glow, deep shadows, atmospheric haze. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters."
+  },
+  {
+   "id": "hall_satan",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/layout_hall.png"
+   ],
+   "prompt": "Redraw the attached vertical game background as a NEW painting with a DIFFERENT subject: keep only the same composition, perspective, camera height and layout (a deep hall seen from the front, the central floor area stays open, the lower part stays simple and dark because a demon and an altar are drawn over it). Do not copy the objects of the attached image. Subject: the throne hall of the prince of Wrath: a gigantic infernal hall of black obsidian and molten fire, a huge burning throne with horns far in the distance, pillars wrapped in chains, falls of lava on both sides, an inferno sky through broken vaults. Premium dark gothic fantasy painting, rich painterly detail, warm candlelight and crimson glow, deep shadows, atmospheric haze. Empty of characters and creatures. Fill the whole image edge to edge. No text, no letters."
+  },
+  {
+   "id": "card_bloodmoon",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: a huge blood-red full moon over a gothic cathedral spire, red healing light pouring down like a stream of glowing droplets, a single watchful eye shape in the clouds."
+  },
+  {
+   "id": "card_spear",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: a radiant spear of holy white-gold light piercing straight through a cracked stone shield, shards of stone flying, beams of light."
+  },
+  {
+   "id": "card_bonestorm",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: a whirling tornado of skulls and bones spinning around a pale crescent moon, violet ghost light, bone shards flying."
+  },
+  {
+   "id": "card_heavens",
+   "aspect": "2:3",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_pilot/card_slash.png"
+   ],
+   "prompt": "Vertical card illustration for a dark gothic fantasy card game, same art style, rendering, lighting and quality as the attached reference card art (rich painterly oil brushwork, crisp details, warm candlelight and crimson glow, deep shadows, dark cathedral/hellish atmosphere). The main subject is LARGE and centered in the upper two thirds; the bottom quarter is darker and calmer (the card title goes there). Full-bleed artwork edge to edge. No text, no letters, no runes that look like words, no frame, no border, no watermark. Subject: the wrath of the heavens: a massive pillar of holy fire striking down from a burning sky through a broken cathedral vault, a golden all-seeing eye and a sacred seal in the flames, embers everywhere."
+  }
+ ]
+}
