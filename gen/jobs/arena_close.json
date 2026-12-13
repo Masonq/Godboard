@@ -1,0 +1,16 @@
+{
+ "model": "nano-banana-3",
+ "res": "2K",
+ "aspect": "9:16",
+ "items": [
+  {
+   "id": "arena_close",
+   "n": 1,
+   "prompt": "Use the FIRST image as the exact scene and painted style (same temple arena, portal, banners, purple trees, waterfalls, braziers with fire, stone walls, bench with 8 round pedestals). Use the SECOND image only as the reference for how close the camera is and how big the board area is.\nRe-frame the scene with the camera MUCH CLOSER to the platform (zoomed in), like in the second image:\n- The empty stone platform (plain smooth stone, thin gold border, NO tiles, NO grid, NO lines) fills almost the full image width: its near edge spans 96% of the width, its far edge about 75% of the width.\n- The platform occupies the vertical band from 30% to 68% of the image height.\n- The four fire braziers stand right at the four corners of the platform.\n- Directly below the platform (from about 70% to 80% of the height): the stone ledge with exactly 8 round empty pedestals in one row, full width.\n- Above the platform: the temple, glowing portal, banners and sky. Below the bench: dark stone floor to the bottom.\nVertical 9:16. No characters, no text, no UI, no icons.",
+   "refs": [
+    "art/layers/arena_empty.png",
+    "art/ref/board_7x6_ref.jpg"
+   ]
+  }
+ ]
+}
