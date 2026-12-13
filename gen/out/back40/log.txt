@@ -1,0 +1,42 @@
+ares: ok 4.0 cr 34ms
+artemis: ok 4.0 cr 23ms
+bastet: ok 4.0 cr 24ms
+bogatyr: ok 4.0 cr 34ms
+fenrir: ok 4.0 cr 32ms
+freya: ok 4.0 cr 24ms
+hades: ok 4.0 cr 40ms
+heimdall: ok 4.0 cr 24ms
+horus: ok 4.0 cr 24ms
+isis: ok 4.0 cr 24ms
+jorogumo: ok 4.0 cr 24ms
+jotun: ok 4.0 cr 44ms
+kappa: ok 4.0 cr 39ms
+koschei: ok 4.0 cr 41ms
+leshy: ok 4.0 cr 33ms
+mummy: ok 4.0 cr 25ms
+nekomata: ok 4.0 cr 39ms
+perun: ok 4.0 cr 25ms
+poseidon: ok 4.0 cr 25ms
+ra: ok 4.0 cr 28ms
+raijin: ok 4.0 cr 37ms
+rusalka: ok 4.0 cr 24ms
+sekhmet: ok 4.0 cr 39ms
+set: ok 4.0 cr 24ms
+tengu: ok 4.0 cr 25ms
+valkyrie: ok 4.0 cr 22ms
+vodyanoy: ok 4.0 cr 26ms
+yuki_onna: ok 4.0 cr 22ms
+zeus: ok 4.0 cr 24ms
+zmey: ok 4.0 cr 31ms
+anubis: ok 4.0 cr 44ms
+athena: ok 4.0 cr 46ms
+baba_yaga: ok 4.0 cr 46ms
+kitsune: ok 4.0 cr 55ms
+medusa: ok 4.0 cr 51ms
+odin: ok 4.0 cr 59ms
+oni: ok 4.0 cr 54ms
+thor_transp: FAIL 400 The input or output was flagged as sensitive. Please try again with different inputs.
+loki: FAIL 400 The input or output was flagged as sensitive. Please try again with different inputs.
+thor: FAIL 400 The input or output was flagged as sensitive. Please try again with different inputs.
+minotaur: ok 4.0 cr 137ms
+balance: {"code": 200, "msg": "success", "data": 1016.4}
