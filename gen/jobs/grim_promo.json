@@ -1,0 +1,24 @@
+{
+ "model": "nano-banana-3",
+ "items": [
+  {
+   "id": "promo_wrath",
+   "aspect": "16:9",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/promo_mammon.png",
+    "gen/out/grim_wrath/boss_satan.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep the same wide banner format, composition style and colour richness, but with a NEW subject. Sharp crisp details, dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. Fill the whole image edge to edge, no border. No text, no letters. The subject: wide promo banner: the demon prince of Wrath exactly as he looks in the second attached image (red skin, black ram horns, bat wings, fire crown, black spiked armour, flaming trident) standing in his infernal throne hall of black obsidian with falls of lava and fire."
+  },
+  {
+   "id": "promo_envy",
+   "aspect": "16:9",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/promo_mammon.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep the same wide banner format, composition style and colour richness, but with a NEW subject. Sharp crisp details, dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. Fill the whole image edge to edge, no border. No text, no letters. The subject: wide promo banner: LEVIATHAN, the demon prince of Envy: a colossal sea serpent demon with dark green and black scales, a crown of jagged coral and bone, many glowing jealous green eyes, rising from a dark flooded sunken cathedral with green ghostly light, drowned pillars, cold green and teal palette with a little gold."
+  }
+ ]
+}
