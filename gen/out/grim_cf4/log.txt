@@ -1,0 +1,6 @@
+cf4_common: ok 4.0 cr 24ms
+cf4_rare: ok 4.0 cr 24ms
+cf4_epic: ok 4.0 cr 26ms
+cf4_legend: ok 4.0 cr 23ms
+rune_socket: ok 4.0 cr 21ms
+balance: {"code": 200, "msg": "success", "data": 936.0}
