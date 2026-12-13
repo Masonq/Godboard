@@ -1,0 +1,10 @@
+koschei_a: ok 4.0 cr 44ms
+tengu_a: ok 4.0 cr 39ms
+tengu_b: ok 4.0 cr 41ms
+tengu_c: ok 4.0 cr 42ms
+set_a: ok 4.0 cr 38ms
+set_c: ok 4.0 cr 39ms
+koschei_c: ok 4.0 cr 73ms
+koschei_b: ok 4.0 cr 123ms
+set_b: ok 4.0 cr 130ms
+balance: {"code": 200, "msg": "success", "data": 956.4}
