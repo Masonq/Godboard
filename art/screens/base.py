@@ -26,7 +26,7 @@ def unit(c,n,x,y,size,back,flip=False,hp=1.0,own=True,st=1,bar=True):
         top=y-size*0.93*0.62-6; bw2=size*0.42
         rrect(c,x-bw2/2,top,bw2,5,1.5,(10,12,18),alpha=0.9); rrect(c,x-bw2/2+1,top+1,(bw2-2)*hp,3,1,GREEN if own else RED)
         for k in range(st): star(c,x-(st-1)*5+k*10,top-6,5)
-def battle(dim=0.0):
+def battle(dim=0.0,clean=False):
     c=Image.new('RGBA',(W,H),(0,0,0,255))
     bg=cover(Image.open(G+'layers/bg_v2.png').convert('RGBA'),W,H)
     top=bg.crop((0,0,W,P(SHIFT))).transpose(Image.FLIP_TOP_BOTTOM).filter(ImageFilter.GaussianBlur(P(10)))
@@ -66,6 +66,7 @@ def battle(dim=0.0):
     bw=380; bh=bw*bench.height/bench.width; BY=548
     paste(c,bench,(390-bw)/2,BY,bw,bh,fit=False)
     PX=[105,200,290,380,465,555,645,740]
+    if clean: return c,cell,cw
     for i,n in enumerate(['loki','freya','oni']):
         unit(c,n,(390-bw)/2+bw*PX[i]/851,BY+bh*0.42,cw(7)*1.75,back=False,bar=False)
     enemy=[('koschei',0,2,1),('set',1,0,1),('medusa',1,4,2),('minotaur',2,1,1),('ares',2,3,2),('jorogumo',3,5,1)]

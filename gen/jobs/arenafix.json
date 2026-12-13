@@ -1,0 +1,15 @@
+{
+ "model": "nano-banana-3",
+ "res": "2K",
+ "aspect": "9:16",
+ "items": [
+  {
+   "id": "arena_fix",
+   "n": 3,
+   "prompt": "Edit the attached image (a game battle arena). Keep the composition, camera angle, the board position and size, and the 6 by 8 tile grid with every grout line EXACTLY where it is (the grid is used for unit placement, do not move or add lines). Repaint it so the board looks naturally built into the arena in one consistent painted style: matching warm torch lighting on the tiles, soft contact shadows and ambient occlusion where the board meets the stone walls, the four board corners tucked neatly UNDER the stone fire braziers (braziers stand on top of the corners), the stone bench ledge with exactly 8 round pedestals below the board kept in place and blended. Fix the blurry top area: paint a continuous dusk sky and temple silhouettes up to the top edge. Keep the bottom area plain dark stone floor. No characters, no text, no UI, no icons.",
+   "refs": [
+    "art/ref/clean_layout.png"
+   ]
+  }
+ ]
+}
