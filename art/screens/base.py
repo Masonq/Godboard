@@ -27,35 +27,35 @@ def unit(c,n,x,y,size,back,flip=False,hp=1.0,own=True,st=1,bar=True):
         rrect(c,x-bw2/2,top,bw2,5,1.5,(10,12,18),alpha=0.9); rrect(c,x-bw2/2+1,top+1,(bw2-2)*hp,3,1,GREEN if own else RED)
         for k in range(st): star(c,x-(st-1)*5+k*10,top-6,5)
 def battle(dim=0.0,clean=False):
+    import json as _j
     c=Image.new('RGBA',(W,H),(0,0,0,255))
-    OFF=96; SC=390/1530
-    src=Image.open(G+'layers/arena_v4.png').convert('RGBA'); bg=src.resize((W,int(src.height*W/src.width)),Image.LANCZOS)
+    CX0,CX1=40,1125; SC=390/(CX1-CX0); OFF=95
+    src=Image.open(G+'layers/arena_liked76.png').convert('RGBA').crop((CX0,0,CX1,2080))
+    bg=src.resize((W,int(src.height*W/src.width)),Image.LANCZOS)
     top=bg.crop((0,0,W,P(60))).resize((W,P(OFF)+P(60))).filter(ImageFilter.GaussianBlur(P(12))); c.alpha_composite(top,(0,0))
-    bot=bg.crop((0,bg.height-P(40),W,bg.height)).resize((W,H-P(OFF)-bg.height+P(40))); c.alpha_composite(bot,(0,P(OFF)+bg.height-P(40)))
+    if P(OFF)+bg.height<H:
+        bot=bg.crop((0,bg.height-P(40),W,bg.height)).resize((W,H-P(OFF)-bg.height+P(40))); c.alpha_composite(bot,(0,P(OFF)+bg.height-P(40)))
     a=np.array(bg); ramp=np.clip(np.arange(a.shape[0])/P(50),0,1); a[...,3]=(a[...,3]*ramp[:,None]).astype(np.uint8); c.alpha_composite(Image.fromarray(a),(0,P(OFF)))
     grad(c,0,OFF+60,(8,5,24),0.9,0.0)
-    grad(c,690,844,(8,5,24),0,0.7)
-    sx=lambda x:x*SC; sy=lambda y:y*SC+OFF
-    RY=[1044,1116,1204,1292,1380,1412,1500,1612,1740,1876]
-    def edges(y):
-        pts=[(1080,186,1361),(1457,122,1451),(1845,23,1535)]
-        if y<=pts[1][0]: a,b=pts[0],pts[1]
-        else: a,b=pts[1],pts[2]
-        t=(y-a[0])/(b[0]-a[0]); return a[1]+(b[1]-a[1])*t, a[2]+(b[2]-a[2])*t
+    grad(c,600,844,(8,5,24),0,0.75)
+    sx=lambda x:(x-CX0)*SC; sy=lambda y:y*SC+OFF
+    JJ=_j.load(open(G+'layers/arena_liked76.json')); MM=np.array(JJ['M'],np.float32); T_,BD,BAND=JJ['T'],JJ['bd'],JJ['band']
+    def fl(col,row,fy):
+        fx=BD+(col+0.5)*T_; fyy=BD+(row+fy)*T_ if row<3 else BD+3*T_+BAND+(row-3+fy)*T_
+        return cv2.perspectiveTransform(np.float32([[[fx,fyy]]]),MM)[0,0]
     def cell(col,row,fy=0.5):
-        y0,y1=(RY[row],RY[row+1]) if row<4 else (RY[row+1],RY[row+2])
-        y=y0+(y1-y0)*fy; l,r=edges(y); x=l+(r-l)*(col+0.5)/6; return sx(x),sy(y)
+        q=fl(col,row,fy); return sx(q[0]),sy(q[1])
     def cw(row):
-        y0,y1=(RY[row],RY[row+1]) if row<4 else (RY[row+1],RY[row+2]); l,r=edges((y0+y1)/2); return (r-l)/6*SC
+        a=fl(0,row,0.5); b=fl(1,row,0.5); return (b[0]-a[0])*SC
     if clean: return c,cell,cw
-    PEDX=[207,367,527,687,840,993,1153,1313]; PEDY=1977
+    PEDX=[245,355,465,580,695,810,920,1035]; PEDY=1340
     for i,n in enumerate(['loki','freya','oni']):
-        unit(c,n,sx(PEDX[i]),sy(PEDY)+3,cw(7)*1.75,back=False,bar=False)
-    enemy=[('koschei',0,2,1),('set',1,0,1),('medusa',1,4,2),('minotaur',2,1,1),('ares',2,3,2),('jorogumo',3,5,1)]
-    own=[('thor',4,2,2),('athena',4,4,1),('raijin',5,1,1),('kitsune',5,3,2),('tengu',6,5,1),('anubis',7,2,1)]
+        unit(c,n,sx(PEDX[i]),sy(PEDY)+2,cw(5)*1.9,back=False,bar=False)
+    enemy=[('koschei',0,3,1),('set',0,0,1),('medusa',1,5,2),('minotaur',1,1,1),('ares',2,3,2),('jorogumo',2,6,1)]
+    own=[('thor',3,2,2),('athena',3,4,1),('raijin',4,1,1),('kitsune',4,3,2),('tengu',4,6,1),('anubis',5,3,1)]
     for n,row,col,st in sorted(enemy+own,key=lambda u:u[1]):
-        x,y=cell(col,row,0.62); isown=row>=4
-        unit(c,n,x,y,cw(row)*1.85,back=isown,flip=(isown and col>=3),hp=0.9 if isown else 0.65,own=isown,st=st)
+        x,y=cell(col,row,0.62); isown=row>=3
+        unit(c,n,x,y,cw(row)*2.1,back=isown,flip=(isown and col>=4),hp=0.9 if isown else 0.65,own=isown,st=st)
     # top HUD
     circle_img(c,U+'front/anubis.png',10,12,46,zoom=1.9,oy=0.08)
     text(c,'Maxsim',62,12,13); paste(c,icon('heart'),60,32,18,18); text(c,'76',80,33,12,col=(160,255,170)); rrect(c,102,38,48,7,3.5,(10,12,18),alpha=0.9); rrect(c,103,39,46*0.76,5,2.5,GREEN)
@@ -75,7 +75,7 @@ def battle(dim=0.0,clean=False):
         text(c,v,x-4,y+33,10,'Black',WHITE if act else (170,175,195),box=40,align='c',stroke=1.3)
     return c,cell,cw
 def bottom_bar(c,coins=34):
-    CY=708
+    CY=662
     paste(c,ui('ui_level_badge'),4,CY-28,80,55)
     text(c,'5',4,CY-15,20,'Black',GOLD,box=80,align='c',stroke=2)
     rrect(c,14,CY+30,60,6,3,(10,12,18),alpha=0.9); rrect(c,15,CY+31,58*0.6,4,2,(150,130,255))
