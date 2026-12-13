@@ -1,0 +1,4 @@
+arena_fix_2: ok 6.0 cr 27ms
+arena_fix_0: ok 6.0 cr 52ms
+arena_fix_1: ok 6.0 cr 75ms
+balance: {"code": 200, "msg": "success", "data": 674.4}
