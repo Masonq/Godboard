@@ -11,7 +11,8 @@ log=[]; tasks={}
 for j in jobs['items']:
     inp={'prompt':j['prompt'],'aspect_ratio':j.get('aspect',jobs.get('aspect','1:1')),'resolution':j.get('res',jobs.get('res','1K')),'output_format':'png','image_input':[RAW+p for p in j.get('refs',jobs.get('refs',[]))]}
     if j.get('bg',jobs.get('bg')): inp['background']=j.get('bg',jobs.get('bg'))
-    if not jobs.get('model','nano-banana-3').startswith('nano-banana'): inp={'prompt':j['prompt'],'image_urls':inp['image_input'],'output_format':'png','image_size':inp['aspect_ratio']}
+    if jobs.get('model','').startswith('gpt-image-2'): inp={'prompt':j['prompt'],'input_urls':inp['image_input'],'aspect_ratio':inp['aspect_ratio'],'resolution':inp['resolution']}
+    elif not jobs.get('model','nano-banana-3').startswith('nano-banana'): inp={'prompt':j['prompt'],'image_urls':inp['image_input'],'output_format':'png','image_size':inp['aspect_ratio']}
     for n in range(j.get('n',1)):
         try:
             r=api('POST','https://api.kie.ai/api/v1/jobs/createTask',{'model':jobs.get('model','nano-banana-3'),'input':inp})

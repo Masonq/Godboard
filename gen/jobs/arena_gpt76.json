@@ -1,0 +1,15 @@
+{
+ "model": "gpt-image-2-image-to-image",
+ "res": "2K",
+ "aspect": "9:16",
+ "items": [
+  {
+   "id": "arena_gpt76",
+   "n": 1,
+   "prompt": "Vertical 9:16 mobile auto-battler game battle arena background, top-down 3/4 camera view from above at about 45 degrees, painted fantasy mobile game art style exactly like the attached image (temple of the gods, glowing blue portal, banners, purple trees, waterfalls, stone walls, warm fire braziers).\nIn the middle a large stone game board, seen in perspective (far edge narrower), occupying the full width of the image between 32% and 70% of the image height.\nTHE BOARD GRID IS THE MOST IMPORTANT PART. COUNT CAREFULLY:\n- EXACTLY 7 columns of tiles from left to right (1,2,3,4,5,6,7).\n- EXACTLY 6 rows of tiles from far to near (1,2,3,4,5,6).\n- 42 tiles in total, all the same size, large square stone slabs with clear straight grout lines.\n- Far 3 rows: warm reddish-brown stone. Near 3 rows: cool blue-grey stone. A thin glowing golden rune line between row 3 and row 4.\n- A thin gold border around the board. The four corners of the board sit under four stone fire braziers.\nDirectly below the board: a stone ledge with exactly 8 empty round stone pedestals in one straight row (bench).\nBottom 20% of the image: plain dark stone floor. Top: temple, portal, sky.\nNo characters, no units, no text, no letters, no numbers, no UI.",
+   "refs": [
+    "art/layers/arena_main.png"
+   ]
+  }
+ ]
+}

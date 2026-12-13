@@ -26,7 +26,7 @@ def unit(c,n,x,y,size,back,flip=False,hp=1.0,own=True,st=1,bar=True):
         top=y-size*0.93*0.62-6; bw2=size*0.42
         rrect(c,x-bw2/2,top,bw2,5,1.5,(10,12,18),alpha=0.9); rrect(c,x-bw2/2+1,top+1,(bw2-2)*hp,3,1,GREEN if own else RED)
         for k in range(st): star(c,x-(st-1)*5+k*10,top-6,5)
-def battle(dim=0.0,clean=False):
+def battle(dim=0.0,clean=False,bgonly=False,layout=None):
     c=Image.new('RGBA',(W,H),(0,0,0,255))
     CX0,CX1=70,955; SC=390/(CX1-CX0); OFF=150
     src=Image.open(G+'layers/arena_8x8.jpg').convert('RGBA').crop((CX0,0,CX1,1024))
@@ -51,6 +51,18 @@ def battle(dim=0.0,clean=False):
     bw=372; bh=bw*bench.height/bench.width; BY=sy(848)+14
     paste(c,bench,(390-bw)/2,BY,bw,bh,fit=False)
     PX=[105,200,290,380,465,555,645,740]
+    if bgonly:
+        L=dict(units=[],bench=[])
+        for i,n in enumerate(['loki','freya','oni']): L['bench'].append(dict(n=n,x=(390-bw)/2+bw*PX[i]/851,y=BY+bh*0.42,s=cw(7)*2.0))
+        enemy=[('koschei',0,3,1),('set',1,0,1),('medusa',1,5,2),('minotaur',2,2,1),('ares',3,4,2),('jorogumo',2,7,1)]
+        own=[('thor',4,3,2),('athena',4,5,1),('raijin',5,1,1),('kitsune',5,4,2),('tengu',6,6,1),('anubis',7,3,1)]
+        for n,row,col,st in sorted(enemy+own,key=lambda u:u[1]):
+            x,y=cell(col,row,0.62); isown=row>=4
+            L['units'].append(dict(n=n,x=x,y=y,s=cw(row)*2.15,back=isown,flip=bool(isown and col>=4),hp=0.9 if isown else 0.65,own=isown,st=st))
+        L['cells']=[[[round(v,2) for v in cell(cc,r,0.62)] for cc in range(8)] for r in range(8)]
+        L['cw']=[round(cw(r),2) for r in range(8)]
+        L['ped']=[[round((390-bw)/2+bw*px/851,2),round(BY+bh*0.42,2)] for px in PX]
+        return c,L
     for i,n in enumerate(['loki','freya','oni']):
         unit(c,n,(390-bw)/2+bw*PX[i]/851,BY+bh*0.42,cw(7)*2.0,back=False,bar=False)
     enemy=[('koschei',0,3,1),('set',1,0,1),('medusa',1,5,2),('minotaur',2,2,1),('ares',3,4,2),('jorogumo',2,7,1)]
