@@ -1,0 +1,7 @@
+board_flat_0: ok 6.0 cr 31ms
+board_flat_1: ok 6.0 cr 36ms
+bg_temple_1: ok 6.0 cr 50ms
+bench_1: ok 6.0 cr 258ms
+bg_temple_0: ok 6.0 cr 421ms
+bench_0: ok 6.0 cr 418ms
+balance: {"code": 200, "msg": "success", "data": 830.4}
