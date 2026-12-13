@@ -1,0 +1,16 @@
+{
+ "model": "nano-banana-3",
+ "res": "2K",
+ "aspect": "9:16",
+ "refs": [
+  "art/ref/battle_ref.jpg",
+  "art/ref/arena_style.png"
+ ],
+ "items": [
+  {
+   "id": "bg_v2",
+   "n": 3,
+   "prompt": "Recreate the scene of the FIRST reference image with EXACTLY the same camera angle, lens and perspective, same temple arena surroundings (torches, banners, waterfalls, purple trees, glowing portal at the top), same colors and painted style (second image is extra style reference). Change: the central board area becomes a single EMPTY smooth stone platform with a thin carved gold border: no tiles, no grid lines, no runes, no circles, no patterns, no characters. The platform has exactly the same trapezoid shape, size and position as the board in the first reference (top edge at about 24% of image height, bottom edge at about 48%, slightly narrower at the top). Below the platform: an empty dark stone floor down to the bottom of the image, no pedestals, no bench, no objects. Remove ALL UI, text, icons, buttons and characters. Vertical 9:16."
+  }
+ ]
+}
