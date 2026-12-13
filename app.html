@@ -26,28 +26,29 @@ html,body{height:100%;background:#0a0716;overflow:hidden;font-family:M,system-ui
 #syn span{font-size:10px;font-weight:900}
 .off img{filter:grayscale(1) brightness(.75);opacity:.8}.off span{color:#aab}
 #shop{left:0;width:390px;transition:transform .28s ease, opacity .28s;}
+#syn{transition:opacity .2s}#syn.dim{opacity:0;pointer-events:none}
 #shop.hide{transform:translateY(30px);opacity:0}#shop>*{pointer-events:auto}#shop.hide>*{pointer-events:none}
 #rw{inset:0;display:flex;flex-direction:column;align-items:center;transition:opacity .3s}
 #rw.hide{opacity:0;pointer-events:none}
 .row{display:flex;justify-content:space-between;width:172px;font-size:11.5px;font-weight:700;margin:3px 0}
 </style></head><body><div id="wrap"><div id="st"></div></div>
 <script>
-const L={"units": [{"n": "koschei", "x": 180.44121213376985, "y": 352.74711864406777, "s": 63.16982615722514, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 1}, {"n": "set", "x": 86.4175094277071, "y": 368.2766101694915, "s": 66.43322696945836, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 1}, {"n": "medusa", "x": 241.85012307819815, "y": 368.2766101694915, "s": 66.43322696945836, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 2}, {"n": "minotaur", "x": 146.00672205876256, "y": 385.7803389830508, "s": 70.06958787451825, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 1}, {"n": "jorogumo", "x": 310.0521118063901, "y": 385.7803389830508, "s": 70.06958787451825, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 1}, {"n": "ares", "x": 212.57592619452154, "y": 405.1084745762712, "s": 74.1255288840081, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 2}, {"n": "thor", "x": 176.79487671459947, "y": 426.8515254237288, "s": 78.6476700095313, "back": true, "flip": false, "hp": 0.9, "own": true, "st": 2}, {"n": "athena", "x": 250.49672578840494, "y": 426.8515254237288, "s": 78.6476700095313, "back": true, "flip": true, "hp": 0.9, "own": true, "st": 1}, {"n": "raijin", "x": 97.05194148605528, "y": 451.40610169491526, "s": 83.77587128589781, "back": true, "flip": false, "hp": 0.9, "own": true, "st": 1}, {"n": "kitsune", "x": 214.85401848244996, "y": 451.40610169491526, "s": 83.77587128589781, "back": true, "flip": true, "hp": 0.9, "own": true, "st": 2}, {"n": "tengu", "x": 300.2147735278272, "y": 479.1511864406779, "s": 89.55675272471095, "back": true, "flip": true, "hp": 0.9, "own": true, "st": 1}, {"n": "anubis", "x": 172.65588703327668, "y": 510.9681355932203, "s": 96.17679437238407, "back": true, "flip": false, "hp": 0.9, "own": true, "st": 1}], "bench": [{"n": "loki", "x": 54.89894242068155, "y": 569.2486686788948, "s": 89.46678546268285}, {"n": "freya", "x": 96.42655699177438, "y": 569.2486686788948, "s": 89.46678546268285}, {"n": "oni", "x": 135.76850763807286, "y": 569.2486686788948, "s": 89.46678546268285}]};const V='1797141153';
+const L={"units": [{"n": "koschei", "x": 180.44121213376985, "y": 352.74711864406777, "s": 63.16982615722514, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 1}, {"n": "set", "x": 86.4175094277071, "y": 368.2766101694915, "s": 66.43322696945836, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 1}, {"n": "medusa", "x": 241.85012307819815, "y": 368.2766101694915, "s": 66.43322696945836, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 2}, {"n": "minotaur", "x": 146.00672205876256, "y": 385.7803389830508, "s": 70.06958787451825, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 1}, {"n": "jorogumo", "x": 310.0521118063901, "y": 385.7803389830508, "s": 70.06958787451825, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 1}, {"n": "ares", "x": 212.57592619452154, "y": 405.1084745762712, "s": 74.1255288840081, "back": false, "flip": false, "hp": 0.65, "own": false, "st": 2}, {"n": "thor", "x": 176.79487671459947, "y": 426.8515254237288, "s": 78.6476700095313, "back": true, "flip": false, "hp": 0.9, "own": true, "st": 2}, {"n": "athena", "x": 250.49672578840494, "y": 426.8515254237288, "s": 78.6476700095313, "back": true, "flip": true, "hp": 0.9, "own": true, "st": 1}, {"n": "raijin", "x": 97.05194148605528, "y": 451.40610169491526, "s": 83.77587128589781, "back": true, "flip": false, "hp": 0.9, "own": true, "st": 1}, {"n": "kitsune", "x": 214.85401848244996, "y": 451.40610169491526, "s": 83.77587128589781, "back": true, "flip": true, "hp": 0.9, "own": true, "st": 2}, {"n": "tengu", "x": 300.2147735278272, "y": 479.1511864406779, "s": 89.55675272471095, "back": true, "flip": true, "hp": 0.9, "own": true, "st": 1}, {"n": "anubis", "x": 172.65588703327668, "y": 510.9681355932203, "s": 96.17679437238407, "back": true, "flip": false, "hp": 0.9, "own": true, "st": 1}], "bench": [{"n": "loki", "x": 54.89894242068155, "y": 569.2486686788948, "s": 89.46678546268285}, {"n": "freya", "x": 96.42655699177438, "y": 569.2486686788948, "s": 89.46678546268285}, {"n": "oni", "x": 135.76850763807286, "y": 569.2486686788948, "s": 89.46678546268285}]};const V='1797141570';
 const tg=window.Telegram&&Telegram.WebApp;try{tg.ready();tg.expand();tg.setHeaderColor&&tg.setHeaderColor('#0a0716');tg.setBackgroundColor&&tg.setBackgroundColor('#0a0716');tg.disableVerticalSwipes&&tg.disableVerticalSwipes()}catch(e){}
 const st=document.getElementById('st');
 const A=(p)=>p+'?v='+V;
 function el(tag,cls,css,html){const e=document.createElement(tag);if(cls)e.className=cls;if(css)e.style.cssText=css;if(html!=null)e.innerHTML=html;return e}
 function img(src,css,cls){const e=el('img',cls||'abs',css);e.src=A(src);e.draggable=false;return e}
-let H,OFF,S;
+let H,OFF,S,DY=0;
 function layout(){
  const vw=innerWidth, vh=(tg&&tg.viewportStableHeight)||innerHeight;
- S=Math.min(vw/390,vh/844); H=844; OFF=150;
+ S=vw/390; H=vh/S; DY=Math.round(H-844); OFF=150;
  st.style.transform='scale('+S+')';st.style.height=H+'px';document.getElementById('wrap').style.alignItems='flex-start';
  render();
 }
 function star(n){return '★'.repeat(n)}
 function unit(u,y0){
- const s=u.s, x=u.x, y=u.y;
+ const s=u.s, x=u.x, y=u.y+DY;
  const d=el('div','u',`left:${x-s/2}px;top:${y-s*0.93}px;width:${s}px;height:${s}px`);
  const sh=el('div','sh',`left:${s*0.3}px;top:${s*0.93-s*0.045}px;width:${s*0.4}px;height:${s*0.09}px`);d.appendChild(sh);
  const im=el('img','',u.flip?'transform:scaleX(-1)':'');im.src=A('a/u/'+(u.back?'back_':'front_')+u.n+'.webp');d.appendChild(im);
@@ -58,7 +59,9 @@ function unit(u,y0){
 }
 function render(){
  st.innerHTML='';
- st.appendChild(img('a/bg.jpg','left:0;top:0;width:390px;height:844px'));
+ if(DY>0){const f=img('a/bg.jpg','left:-20px;top:-20px;width:430px;height:'+(DY+200)+'px;object-fit:cover;object-position:top;filter:blur(14px) brightness(.7)');st.appendChild(f)}
+ st.appendChild(img('a/bg.jpg',`left:0;top:${DY}px;width:390px;height:844px`));
+ st.appendChild(el('div','abs fade',`top:0;height:150px;background:linear-gradient(#08051af0,#08051a00)`));
  L.bench.forEach(b=>unit({...b,back:false},0));
  L.units.forEach(u=>unit(u));
  // HUD
@@ -78,7 +81,7 @@ function render(){
   const d=el('div',a?'':'off');const m=el('img');m.src=A('a/ui/'+i+'.webp');d.appendChild(m);d.appendChild(el('span','t',a?'':'color:#aab',v));syn.appendChild(d)});
  st.appendChild(syn);
  // bottom bar
- const CY=700;
+ const CY=H-144;
  st.appendChild(img('a/ui/ui_level_badge.webp',`left:4px;top:${CY-28}px;width:80px;height:55px`));
  st.appendChild(el('div','abs t',`left:4px;top:${CY-17}px;width:80px;text-align:center;font-size:20px;font-weight:900;color:#ffe08c`,'5'));
  st.appendChild(el('div','abs hp',`left:14px;top:${CY+30}px;width:60px;height:6px`,'<i style="width:60%;height:4px;background:#9682ff"></i>'));
@@ -96,7 +99,7 @@ function render(){
 const HEROES=[['valkyrie','Валькирия',1,'#d7dae2',['pan_asgard','cls_guardian'],0],['leshy','Леший',1,'#d7dae2',['pan_slavic','cls_guardian'],0],['bastet','Бастет',2,'#6ee682',['pan_egypt','cls_assassin'],0],['oni','Они',3,'#64beff',['pan_japan','cls_warrior'],1],['zeus','Зевс',4,'#cd8cff',['pan_olympus','cls_mage'],0]];
 let shopOpen=false;
 function buildShop(){
- const PT=300,PB=PT+158;
+ const PT=300+DY,PB=PT+158;
  const sh=el('div','abs'+(shopOpen?'':' hide'),`top:0;left:0;width:390px;height:${H}px;pointer-events:none`);sh.id='shop';
  sh.appendChild(el('div','abs',`left:0;top:${PT}px;width:390px;height:${PB-PT}px;clip-path:polygon(14px 0,376px 0,390px 100%,0 100%);background:rgba(30,34,62,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid #7882be`));
  sh.appendChild(el('div','abs',`left:0;top:${PB}px;width:390px;height:4px;background:#464e78`));
@@ -126,11 +129,11 @@ function buildShop(){
  sh.appendChild(el('div','abs pill',`left:52px;top:${OY+29}px;width:268px;height:20px;border-radius:10px;font-size:8.5px;font-weight:700;color:#c8d0f0;text-align:center;line-height:20px;opacity:.85`,'Сейчас чаще всего выпадают герои за 1–2 монеты'));
  sh.appendChild(cx);st.appendChild(sh);
 }
-function toggleShop(v){shopOpen=(v===undefined)?!shopOpen:v;const s=document.getElementById('shop');s.classList.toggle('hide',!shopOpen)}
+function toggleShop(v){shopOpen=(v===undefined)?!shopOpen:v;const s=document.getElementById('shop');s.classList.toggle('hide',!shopOpen);const y=document.getElementById('syn');if(y)y.classList.toggle('dim',shopOpen&&DY<0)}
 let rwShown=false;
 function buildReward(){
  const r=el('div','abs'+(rwShown?' hide':''),`background:rgba(6,4,18,.7)`);r.id='rw';
- r.innerHTML=`<div style="position:relative;width:320px;margin-top:160px">
+ r.innerHTML=`<div style="position:relative;width:320px;margin-top:${160+Math.max(0,DY/2)}px">
  <div style="position:absolute;left:10%;top:15%;width:80%;height:70%;border-radius:50%;background:radial-gradient(#ffbe5066,#0000 70%)"></div>
  <img src="${A('a/ui/ui_reward_banner.webp')}" style="width:320px;position:relative">
  <div class="t" style="position:absolute;top:8%;width:100%;text-align:center;font-size:19px;font-weight:900;color:#ffe08c">ПОБЕДА!</div>
