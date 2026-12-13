@@ -1,0 +1,56 @@
+{
+ "model": "nano-banana-3",
+ "items": [
+  {
+   "id": "cf2_rare",
+   "aspect": "3:4",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_cf2a/cf2_common.png"
+   ],
+   "prompt": "Redraw the attached card FRAME with EXACTLY the same layout, geometry, proportions and positions of every part (arched art window, name ribbon banner, gem under the banner, bottom plaque with four round sockets, round socket ring in the top-left corner) and the same flat pure green #00FF00 inside the window, inside the top-left ring and around the card \u2014 only change the materials and colours: the metal is polished cold silver-steel with subtle blue enamel inlays, the banner is dark navy leather with silver trim, the gem under the banner is a bright sapphire-blue gem, a faint cold blue glow along the inner edges. Crisp clean edges, high-detail painted metal, no text, no letters, no numbers, nothing inside the sockets, no drop shadow."
+  },
+  {
+   "id": "cf2_epic",
+   "aspect": "3:4",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_cf2a/cf2_common.png"
+   ],
+   "prompt": "Redraw the attached card FRAME with EXACTLY the same layout, geometry, proportions and positions of every part (arched art window, name ribbon banner, gem under the banner, bottom plaque with four round sockets, round socket ring in the top-left corner) and the same flat pure green #00FF00 inside the window, inside the top-left ring and around the card \u2014 only change the materials and colours: the metal is dark gold with deep violet-purple enamel and amethyst details, the banner is deep purple velvet with gold trim, the gem under the banner is a glowing violet amethyst, a faint violet magical glow along the inner edges. Crisp clean edges, high-detail painted metal, no text, no letters, no numbers, nothing inside the sockets, no drop shadow."
+  },
+  {
+   "id": "cf2_legend",
+   "aspect": "3:4",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_cf2a/cf2_common.png"
+   ],
+   "prompt": "Redraw the attached card FRAME with EXACTLY the same layout, geometry, proportions and positions of every part (arched art window, name ribbon banner, gem under the banner, bottom plaque with four round sockets, round socket ring in the top-left corner) and the same flat pure green #00FF00 inside the window, inside the top-left ring and around the card \u2014 only change the materials and colours: the metal is radiant ornate bright gold with rich engravings, small sun rays and tiny rubies, the banner is crimson velvet with heavy gold trim, the gem under the banner is a large glowing golden-orange topaz, a warm golden glow along the inner edges. Crisp clean edges, high-detail painted metal, no text, no letters, no numbers, nothing inside the sockets, no drop shadow."
+  },
+  {
+   "id": "med_red",
+   "aspect": "1:1",
+   "res": "1K",
+   "prompt": "Game UI asset, front view: a single round MEDALLION coin for a dark gothic fantasy card game, used to show a big number on a card. A thick ornate dark gold rim with tiny filigree, and a smooth slightly domed deep blood-red ruby enamel face in the middle, empty (the number is printed later), soft inner glow, painterly high-detail, warm candlelight shading. The medallion fills about 90% of the image, centered. Background is perfectly flat solid pure green #00FF00. No text, no numbers, no symbols, no drop shadow."
+  },
+  {
+   "id": "med_blue",
+   "aspect": "1:1",
+   "res": "1K",
+   "prompt": "Game UI asset, front view: a single round MEDALLION coin for a dark gothic fantasy card game, used to show a big number on a card. A thick ornate silver-steel rim with tiny filigree, and a smooth slightly domed deep sapphire-blue enamel face in the middle, empty (the number is printed later), soft inner glow, painterly high-detail, warm candlelight shading. The medallion fills about 90% of the image, centered. Background is perfectly flat solid pure green #00FF00. No text, no numbers, no symbols, no drop shadow."
+  },
+  {
+   "id": "med_gold",
+   "aspect": "1:1",
+   "res": "1K",
+   "prompt": "Game UI asset, front view: a single round MEDALLION coin for a dark gothic fantasy card game, used to show a big number on a card. A thick ornate antique bronze rim with tiny filigree, and a smooth slightly domed dark amber-gold enamel face in the middle, empty (the number is printed later), soft inner glow, painterly high-detail, warm candlelight shading. The medallion fills about 90% of the image, centered. Background is perfectly flat solid pure green #00FF00. No text, no numbers, no symbols, no drop shadow."
+  },
+  {
+   "id": "lvl_tag",
+   "aspect": "16:9",
+   "res": "1K",
+   "prompt": "Game UI asset, front view: a small horizontal hanging TAG plate for a dark gothic card game, shaped like a short pointed ribbon/shield of dark leather with a thin antique gold border and two tiny gold rivets, plain and empty in the middle (level pips are drawn on it later). It fills about 80% of the image width, centered. Background is perfectly flat solid pure green #00FF00. No text, no numbers, no drop shadow."
+  }
+ ]
+}
