@@ -1,7 +1,7 @@
 import sys,math; sys.path.insert(0,'/home/claude/godboard/art/screens')
 from lib import *
 G='/home/claude/godboard/art/'; U=G+'units/'; UI=G+'ui2/'
-SHIFT=110
+SHIFT=140
 def ui(n): return Image.open(UI+n+'.png')
 def nine(im,w,h,f=0.22):
     im=im.copy(); W0,H0=im.size; cx=int(min(W0,H0)*f); cy=cx; tw,th=P(w),P(h); s=th/H0*1.0
@@ -28,14 +28,18 @@ def unit(c,n,x,y,size,back,flip=False,hp=1.0,own=True,st=1,bar=True):
         for k in range(st): star(c,x-(st-1)*5+k*10,top-6,5)
 def battle(dim=0.0):
     c=Image.new('RGBA',(W,H),(0,0,0,255))
-    bg=cover(Image.open(G+'layers/bg_temple.png').convert('RGBA'),W,H)
+    bg=cover(Image.open(G+'layers/bg_v2.png').convert('RGBA'),W,H)
     top=bg.crop((0,0,W,P(SHIFT))).transpose(Image.FLIP_TOP_BOTTOM).filter(ImageFilter.GaussianBlur(P(10)))
-    c.alpha_composite(top,(0,0)); c.alpha_composite(bg,(0,P(SHIFT)))
-    grad(c,0,SHIFT+70,(8,5,24),0.97,0.0)
+    top=bg.crop((0,0,W,P(70))).resize((W,P(SHIFT)+P(70))).filter(ImageFilter.GaussianBlur(P(14)))
+    c.alpha_composite(top,(0,0))
+    a=np.array(bg); ramp=np.clip(np.arange(a.shape[0])/P(70),0,1); a[...,3]=(a[...,3]*ramp[:,None]).astype(np.uint8)
+    c.alpha_composite(Image.fromarray(a),(0,P(SHIFT)))
+    grad(c,0,SHIFT+60,(8,5,24),0.97,0.0)
     grad(c,660,844,(8,5,24),0,0.9)
     # board into plaza
     flat=cv2.imread(G+'layers/board_flat.png',cv2.IMREAD_COLOR)[:,:,::-1]; fh,fw=flat.shape[:2]
-    T0,T1,B0,B1,YT,YB=56,334,6,384,196+SHIFT+2,500+SHIFT-4
+    sx=lambda x:x*0.3103-42.4; sy=lambda y:y*0.3103+SHIFT
+    T0,T1,B0,B1,YT,YB=sx(352),sx(1188),sx(163),sx(1388),sy(654),sy(1288)
     dst=np.float32([[P(T0),P(YT)],[P(T1),P(YT)],[P(B1),P(YB)],[P(B0),P(YB)]])
     M=cv2.getPerspectiveTransform(np.float32([[0,0],[fw,0],[fw,fh],[0,fh]]),dst)
     warp=cv2.warpPerspective(np.dstack([flat,np.full((fh,fw),255,np.uint8)]),M,(W,H),flags=cv2.INTER_AREA,borderValue=(0,0,0,0))
@@ -48,16 +52,16 @@ def battle(dim=0.0):
     cw=lambda row: cell(1,row)[0]-cell(0,row)[0]
     # bench
     bench=Image.open(G+'layers/bench_1.png'); bench=bench.crop((0,0,bench.width,int(bench.height*0.72)))
-    bw=380; bh=bw*bench.height/bench.width; BY=616
+    bw=380; bh=bw*bench.height/bench.width; BY=548
     paste(c,bench,(390-bw)/2,BY,bw,bh,fit=False)
     PX=[105,200,290,380,465,555,645,740]
     for i,n in enumerate(['loki','freya','oni']):
-        unit(c,n,(390-bw)/2+bw*PX[i]/851,BY+bh*0.42,62,back=False,bar=False)
+        unit(c,n,(390-bw)/2+bw*PX[i]/851,BY+bh*0.42,cw(7)*1.75,back=False,bar=False)
     enemy=[('koschei',0,2,1),('set',1,0,1),('medusa',1,4,2),('minotaur',2,1,1),('ares',2,3,2),('jorogumo',3,5,1)]
     own=[('thor',4,2,2),('athena',4,4,1),('raijin',5,1,1),('kitsune',5,3,2),('tengu',6,5,1),('anubis',7,2,1)]
     for n,row,col,st in sorted(enemy+own,key=lambda u:u[1]):
-        x,y=cell(col,row,0.62); isown=row>=4
-        unit(c,n,x,y,cw(row)*2.0,back=isown,flip=(isown and col>=3),hp=0.9 if isown else 0.65,own=isown,st=st)
+        x,y=cell(col,row,0.6); isown=row>=4
+        unit(c,n,x,y,cw(row)*1.85,back=isown,flip=(isown and col>=3),hp=0.9 if isown else 0.65,own=isown,st=st)
     # top HUD
     circle_img(c,U+'front/anubis.png',10,12,46,zoom=1.9,oy=0.08)
     text(c,'Maxsim',62,12,13); paste(c,icon('heart'),60,32,18,18); text(c,'76',80,33,12,col=(160,255,170)); rrect(c,102,38,48,7,3.5,(10,12,18),alpha=0.9); rrect(c,103,39,46*0.76,5,2.5,GREEN)
@@ -75,9 +79,9 @@ def battle(dim=0.0):
         if not act: a=im.split()[3]; im=im.convert('LA').convert('RGBA'); im.putalpha(a.point(lambda v:int(v*0.75)))
         paste(c,im,x,y,32,32)
         text(c,v,x-4,y+33,10,'Black',WHITE if act else (170,175,195),box=40,align='c',stroke=1.3)
-    return c,cell
+    return c,cell,cw
 def bottom_bar(c,coins=34):
-    CY=742
+    CY=708
     paste(c,ui('ui_level_badge'),4,CY-28,80,55)
     text(c,'5',4,CY-15,20,'Black',GOLD,box=80,align='c',stroke=2)
     rrect(c,14,CY+30,60,6,3,(10,12,18),alpha=0.9); rrect(c,15,CY+31,58*0.6,4,2,(150,130,255))

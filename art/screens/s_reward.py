@@ -1,5 +1,5 @@
 from base import *
-c,cell=battle(); bottom_bar(c)
+c,cell,cw=battle(); bottom_bar(c)
 c.alpha_composite(Image.new('RGBA',c.size,(6,4,18,170)))
 glow=Image.new('RGBA',c.size,(0,0,0,0)); ImageDraw.Draw(glow).ellipse([P(20),P(170),P(370),P(560)],fill=(255,190,80,90)); c.alpha_composite(glow.filter(ImageFilter.GaussianBlur(P(40))))
 bx,by,bw=35,160,320; ban=ui('ui_reward_banner'); bh=bw*ban.height/ban.width
