@@ -1,0 +1,16 @@
+{
+ "model": "nano-banana-3",
+ "res": "2K",
+ "aspect": "9:16",
+ "refs": [
+  "art/layers/bg_v2.png",
+  "art/ref/battle_ref.jpg"
+ ],
+ "items": [
+  {
+   "id": "arena_v3",
+   "n": 4,
+   "prompt": "Use the FIRST image as the exact scene, camera angle and painted style (same temple arena, portal, banners, waterfalls, purple trees, torches). The SECOND image is the reference for camera angle and board look. Paint into the central platform a beautiful integrated game board: exactly 6 columns and 8 rows of square stone tiles in correct perspective (same camera angle as the reference, rows get slightly smaller toward the top), the far 4 rows warm reddish-brown stone, the near 4 rows cool blue-grey stone, a thin glowing golden rune line across the middle between row 4 and row 5. The board fills the whole platform edge to edge; its four corners are tucked BEHIND the four stone fire braziers, the braziers stand on top of the board corners and overlap them, so the board looks naturally built into the arena. Clean straight grout lines, every tile clearly visible, nothing on the tiles. Right below the board: a carved stone ledge with exactly 8 identical empty round stone pedestals in one straight row (bench for units), full width. Below that, plain dark stone floor down to the bottom (UI goes there). No characters, no units, no text, no icons, no UI. Vertical 9:16."
+  }
+ ]
+}
