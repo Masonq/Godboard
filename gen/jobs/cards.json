@@ -1,0 +1,20 @@
+{
+ "model": "nano-banana-3",
+ "res": "1K",
+ "refs": [
+  "art/ui2/ui_card_purple.png",
+  "art/ui2/ui_reward_banner.png"
+ ],
+ "items": [
+  {
+   "id": "card_frame",
+   "aspect": "3:4",
+   "prompt": "Isolated mobile game UI asset on a plain flat light grey background, nothing else in the image, no text, no letters, no characters. Same painted fantasy style and colors as the attached reference (dark purple, ornate gold, warm glow). A premium hero card frame for a shop: vertical rounded rectangle filling 92% of the image, thick ornate carved GOLD border with small glowing blue gems in the four corners and a small crest on top, the inner area is EMPTY deep purple-navy with a soft magical radial glow in the middle and a few tiny floating golden sparkles, at the bottom inside the frame an empty dark ornate name plate with gold trim. Symmetrical, crisp edges."
+  },
+  {
+   "id": "modal_frame",
+   "aspect": "3:4",
+   "prompt": "Isolated mobile game UI asset on a plain flat light grey background, nothing else in the image, no text, no letters, no characters. Same painted fantasy style and colors as the attached reference (dark purple, ornate gold, warm glow). A large premium popup window frame for a fantasy mobile game shop: vertical rounded panel filling 94% of the image, ornate GOLD border with carved filigree, glowing blue gems on the sides, a decorative winged golden crest at the top center, the inner area is EMPTY deep purple-navy with subtle arcane pattern and a soft light glow at the upper middle (where a hero will stand). Symmetrical, crisp edges."
+  }
+ ]
+}
