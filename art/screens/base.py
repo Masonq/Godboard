@@ -30,7 +30,7 @@ def battle(dim=0.0,clean=False):
     import json as _j
     c=Image.new('RGBA',(W,H),(0,0,0,255))
     CX0,CX1=40,1125; SC=390/(CX1-CX0); OFF=95
-    src=Image.open(G+'layers/arena_liked76.png').convert('RGBA').crop((CX0,0,CX1,2080))
+    src=Image.open(G+'layers/arena_final76.png').convert('RGBA').crop((CX0,0,CX1,2080))
     bg=src.resize((W,int(src.height*W/src.width)),Image.LANCZOS)
     top=bg.crop((0,0,W,P(60))).resize((W,P(OFF)+P(60))).filter(ImageFilter.GaussianBlur(P(12))); c.alpha_composite(top,(0,0))
     if P(OFF)+bg.height<H:
