@@ -1,0 +1,16 @@
+{
+ "model": "nano-banana-3",
+ "res": "2K",
+ "aspect": "9:16",
+ "items": [
+  {
+   "id": "arena_7x6",
+   "n": 3,
+   "prompt": "Edit the FIRST image. Keep EVERYTHING exactly the same (arena, sky, temple, portal, banners, braziers, walls, bench with 8 pedestals, floor, colors, lighting, camera angle, board outline and position). Change ONLY the tile grid on the board: the board must have exactly 7 columns and exactly 6 rows of equal tiles, like the board in the SECOND image (7 wide, 6 deep). The far 3 rows warm reddish-brown stone, the near 3 rows cool blue-grey stone, the thin glowing golden rune line stays between row 3 and row 4. Straight clean grout lines, tiles fill the whole board. No characters, no text, no UI.",
+   "refs": [
+    "art/ref/arena_liked.png",
+    "art/ref/board_7x6_ref.jpg"
+   ]
+  }
+ ]
+}
