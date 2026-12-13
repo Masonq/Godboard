@@ -1,0 +1,19 @@
+tengu_1: ok 8.0 cr 27ms
+kappa_0: ok 8.0 cr 23ms
+kappa_1: ok 8.0 cr 35ms
+raijin_0: ok 8.0 cr 32ms
+jorogumo_0: ok 8.0 cr 32ms
+jorogumo_1: ok 8.0 cr 32ms
+zmey_0: ok 8.0 cr 52ms
+rusalka_0: ok 8.0 cr 58ms
+tengu_0: ok 8.0 cr 57ms
+nekomata_0: ok 8.0 cr 59ms
+nekomata_1: ok 8.0 cr 51ms
+zmey_1: ok 8.0 cr 66ms
+yuki_onna_1: ok 8.0 cr 60ms
+raijin_1: ok 8.0 cr 70ms
+baba_yaga_0: ok 8.0 cr 78ms
+yuki_onna_0: ok 8.0 cr 82ms
+rusalka_1: ok 8.0 cr 205ms
+baba_yaga_1: FAIL 500 The upstream API service timed out and no results were returned, please try again.
+balance: {"code": 200, "msg": "success", "data": 1168.4}
