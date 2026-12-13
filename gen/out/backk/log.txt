@@ -1,3 +1,3 @@
-back_koschei_1: ok 4.0 cr 21ms
-back_koschei_0: ok 4.0 cr 95ms
-balance: {"code": 200, "msg": "success", "data": 916.4}
+back_koschei_0: ok 4.0 cr 27ms
+back_koschei_1: ok 4.0 cr 23ms
+balance: {"code": 200, "msg": "success", "data": 884.4}
