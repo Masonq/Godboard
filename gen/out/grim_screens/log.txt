@@ -1,0 +1,4 @@
+bg_bestiary: ok 6.0 cr 38ms
+frame_beast: ok 4.0 cr 38ms
+bg_friends: ok 6.0 cr 50ms
+balance: {"code": 200, "msg": "success", "data": 728.0}
