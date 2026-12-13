@@ -1,0 +1,36 @@
+{
+ "model": "nano-banana-3",
+ "items": [
+  {
+   "id": "bg_temple",
+   "n": 2,
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "art/ref/arena_style.png",
+    "art/ref/battle_ref.jpg"
+   ],
+   "prompt": "Use the first attached image as the exact style and scene reference. Redraw the SAME temple arena scene with the same camera angle and lighting, BUT remove the tiled board and remove the pedestal bench completely: the central area from y=14% to y=75% must be a plain, smooth, dark slightly-lit stone plaza with no tiles, no lines, no patterns, no objects (a game board will be placed there later). Keep the scenery around the edges: columns, waterfalls, torches, purple trees, portal in the distance at the top, rocks at the bottom corners. Lower 25% darker. No characters, no text, no UI."
+  },
+  {
+   "id": "board_flat",
+   "n": 2,
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "art/ref/arena_style.png"
+   ],
+   "prompt": "Painted fantasy game board texture, perfectly flat TOP-DOWN orthographic view (camera straight above, no perspective at all), filling the whole image edge to edge. Exactly 6 columns and 8 rows of equal large square stone tiles separated by thin dark grout lines, perfectly straight grid. Top 4 rows: warm reddish-brown stone (enemy half). Bottom 4 rows: cool blue-grey stone (own half). Between the halves a thin glowing golden rune line across the full width. Subtle checker variation, light cracks, small moss, soft painted texture in the same style as the reference. Thin ornate golden border around the edge. No characters, no text, no objects."
+  },
+  {
+   "id": "bench",
+   "n": 2,
+   "aspect": "16:9",
+   "res": "2K",
+   "refs": [
+    "art/ref/arena_style.png"
+   ],
+   "prompt": "Isolated game asset on a plain flat light grey background: a long carved stone ledge seen from the front and slightly above (same angle as the reference), with exactly 8 identical empty round stone pedestals in one straight row, evenly spaced, golden trims, the ledge spans 90% of image width, centered. Same painted style as the reference. No characters, no text, no scenery, nothing else."
+  }
+ ]
+}
