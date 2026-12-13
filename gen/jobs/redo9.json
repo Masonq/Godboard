@@ -1,0 +1,57 @@
+{
+ "model": "nano-banana-2",
+ "res": "1K",
+ "aspect": "1:1",
+ "refs": [
+  "art/ref/thor.png",
+  "art/ref/anubis.png",
+  "art/ref/oni.png"
+ ],
+ "items": [
+  {
+   "id": "baba_yaga",
+   "n": 2,
+   "prompt": "Use the attached images ONLY as the exact art-style reference: same chibi proportions (big head, small body), same painterly mobile-game rendering, same soft lighting, same plain light grey background, same character scale and framing. Draw a new character: Baba Yaga, a chibi Slavic forest witch, hunched old woman with long hooked nose, wild grey hair, patched dark red headscarf and shawl, holding a wooden pestle and a crooked broom, small green magic wisps. Full body, standing idle battle pose, front 3/4 view facing the viewer, whole character visible including feet and weapon, generous empty margins on all sides, character about 60% of image height, centered. No text, no frame, no ground scenery."
+  },
+  {
+   "id": "zmey",
+   "n": 2,
+   "prompt": "Use the attached images ONLY as the exact art-style reference: same chibi proportions (big head, small body), same painterly mobile-game rendering, same soft lighting, same plain light grey background, same character scale and framing. Draw a new character: Zmey Gorynych, a chibi three-headed green Slavic dragon standing on hind legs, small wings, golden belly scales, each head breathing a tiny flame. Full body, standing idle battle pose, front 3/4 view facing the viewer, whole character visible including feet and weapon, generous empty margins on all sides, character about 60% of image height, centered. No text, no frame, no ground scenery."
+  },
+  {
+   "id": "rusalka",
+   "n": 2,
+   "prompt": "Use the attached images ONLY as the exact art-style reference: same chibi proportions (big head, small body), same painterly mobile-game rendering, same soft lighting, same plain light grey background, same character scale and framing. Draw a new character: Rusalka, a chibi Slavic water maiden with very long wet pale-green hair, pale skin, white linen dress with water drops, flower wreath, glowing water orb in her hands. Full body, standing idle battle pose, front 3/4 view facing the viewer, whole character visible including feet and weapon, generous empty margins on all sides, character about 60% of image height, centered. No text, no frame, no ground scenery."
+  },
+  {
+   "id": "tengu",
+   "n": 2,
+   "prompt": "Use the attached images ONLY as the exact art-style reference: same chibi proportions (big head, small body), same painterly mobile-game rendering, same soft lighting, same plain light grey background, same character scale and framing. Draw a new character: Tengu, a chibi Japanese mountain goblin with red face and long nose, black crow wings, yamabushi monk clothes with pompom sash, holding a feather fan and a short katana. Full body, standing idle battle pose, front 3/4 view facing the viewer, whole character visible including feet and weapon, generous empty margins on all sides, character about 60% of image height, centered. No text, no frame, no ground scenery."
+  },
+  {
+   "id": "kappa",
+   "n": 2,
+   "prompt": "Use the attached images ONLY as the exact art-style reference: same chibi proportions (big head, small body), same painterly mobile-game rendering, same soft lighting, same plain light grey background, same character scale and framing. Draw a new character: Kappa, a chibi Japanese water imp, green turtle-like creature with shell on its back, water-filled dish on top of its head, webbed hands, holding a cucumber-shaped club. Full body, standing idle battle pose, front 3/4 view facing the viewer, whole character visible including feet and weapon, generous empty margins on all sides, character about 60% of image height, centered. No text, no frame, no ground scenery."
+  },
+  {
+   "id": "yuki_onna",
+   "n": 2,
+   "prompt": "Use the attached images ONLY as the exact art-style reference: same chibi proportions (big head, small body), same painterly mobile-game rendering, same soft lighting, same plain light grey background, same character scale and framing. Draw a new character: Yuki-onna, a chibi Japanese snow spirit woman, long black hair, pale blue skin, white kimono with ice patterns, icy breath and snowflakes around her raised hand. Full body, standing idle battle pose, front 3/4 view facing the viewer, whole character visible including feet and weapon, generous empty margins on all sides, character about 60% of image height, centered. No text, no frame, no ground scenery."
+  },
+  {
+   "id": "raijin",
+   "n": 2,
+   "prompt": "Use the attached images ONLY as the exact art-style reference: same chibi proportions (big head, small body), same painterly mobile-game rendering, same soft lighting, same plain light grey background, same character scale and framing. Draw a new character: Raijin, a chibi Japanese thunder god, blue-skinned muscular demon with horns, tiger-skin loincloth, ring of small taiko drums behind his back, drumsticks crackling with lightning. Full body, standing idle battle pose, front 3/4 view facing the viewer, whole character visible including feet and weapon, generous empty margins on all sides, character about 60% of image height, centered. No text, no frame, no ground scenery."
+  },
+  {
+   "id": "jorogumo",
+   "n": 2,
+   "prompt": "Use the attached images ONLY as the exact art-style reference: same chibi proportions (big head, small body), same painterly mobile-game rendering, same soft lighting, same plain light grey background, same character scale and framing. Draw a new character: Jorogumo, a chibi Japanese spider woman, beautiful upper body in dark purple kimono, lower body a large black and purple spider with eight legs, web threads from her fingers. Full body, standing idle battle pose, front 3/4 view facing the viewer, whole character visible including feet and weapon, generous empty margins on all sides, character about 60% of image height, centered. No text, no frame, no ground scenery."
+  },
+  {
+   "id": "nekomata",
+   "n": 2,
+   "prompt": "Use the attached images ONLY as the exact art-style reference: same chibi proportions (big head, small body), same painterly mobile-game rendering, same soft lighting, same plain light grey background, same character scale and framing. Draw a new character: Nekomata, a chibi Japanese two-tailed cat demon standing upright, black and white fur, two flickering blue ghost flames at the tail tips, red collar with bell, claws out. Full body, standing idle battle pose, front 3/4 view facing the viewer, whole character visible including feet and weapon, generous empty margins on all sides, character about 60% of image height, centered. No text, no frame, no ground scenery."
+  }
+ ]
+}

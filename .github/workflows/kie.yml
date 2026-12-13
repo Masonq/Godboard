@@ -1,0 +1,19 @@
+name: kie
+on:
+  workflow_dispatch:
+    inputs:
+      batch: {required: true}
+permissions: {contents: write}
+concurrency: {group: kie, cancel-in-progress: false}
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 gen/kie.py "${{ inputs.batch }}"
+        env: {KIE_API_KEY: "${{ secrets.KIE_API_KEY }}"}
+      - run: |
+          git config user.name kie-bot; git config user.email kie@bot
+          git add gen/out; git commit -m "kie: ${{ inputs.batch }}" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 3; done
