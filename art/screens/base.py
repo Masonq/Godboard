@@ -28,51 +28,33 @@ def unit(c,n,x,y,size,back,flip=False,hp=1.0,own=True,st=1,bar=True):
         for k in range(st): star(c,x-(st-1)*5+k*10,top-6,5)
 def battle(dim=0.0,clean=False):
     c=Image.new('RGBA',(W,H),(0,0,0,255))
-    bg=cover(Image.open(G+'layers/bg_v2.png').convert('RGBA'),W,H)
-    top=bg.crop((0,0,W,P(SHIFT))).transpose(Image.FLIP_TOP_BOTTOM).filter(ImageFilter.GaussianBlur(P(10)))
-    top=bg.crop((0,0,W,P(70))).resize((W,P(SHIFT)+P(70))).filter(ImageFilter.GaussianBlur(P(14)))
-    c.alpha_composite(top,(0,0))
-    a=np.array(bg); ramp=np.clip(np.arange(a.shape[0])/P(70),0,1); a[...,3]=(a[...,3]*ramp[:,None]).astype(np.uint8)
-    c.alpha_composite(Image.fromarray(a),(0,P(SHIFT)))
-    grad(c,0,SHIFT+60,(8,5,24),0.97,0.0)
-    grad(c,660,844,(8,5,24),0,0.9)
-    # board into plaza
-    flat=cv2.imread(G+'layers/board_flat.png',cv2.IMREAD_COLOR)[:,:,::-1]; fh,fw=flat.shape[:2]
-    sx=lambda x:x*0.3103-42.4; sy=lambda y:y*0.3103+SHIFT
-    T0,T1,B0,B1,YT,YB=sx(300),sx(1240),sx(148),sx(1402),sy(600),sy(1312)
-    dst=np.float32([[P(T0),P(YT)],[P(T1),P(YT)],[P(B1),P(YB)],[P(B0),P(YB)]])
-    M=cv2.getPerspectiveTransform(np.float32([[0,0],[fw,0],[fw,fh],[0,fh]]),dst)
-    al=np.full((fh,fw),255,np.uint8); k=int(fw*0.07)
-    for pts in ([(0,0),(k,0),(0,k)],[(fw,0),(fw-k,0),(fw,k)],[(0,fh),(k,fh),(0,fh-k)],[(fw,fh),(fw-k,fh),(fw,fh-k)]): cv2.fillPoly(al,[np.int32(pts)],0)
-    warp=cv2.warpPerspective(np.dstack([flat,al]),M,(W,H),flags=cv2.INTER_AREA,borderValue=(0,0,0,0))
-    m=(warp[...,3]>0).astype(np.uint8)*255; sh=np.zeros((H,W,4),np.uint8); sh[...,3]=(cv2.GaussianBlur(np.roll(m,P(6),0),(0,0),P(6))*0.7).astype(np.uint8)
-    c.alpha_composite(Image.fromarray(sh,'RGBA')); c.alpha_composite(Image.fromarray(warp,'RGBA'))
-    # torches from bg on top of board corners
-    src=np.array(bg); tm=Image.new('L',(W,H),0); dd=ImageDraw.Draw(tm)
-    TL=[(372,462),(400,462),(437,520),(432,580),(442,648),(333,648),(343,580),(336,520)]
-    polys=[TL,[(x+733,y) for x,y in TL],[(40,1072),(110,1072),(152,1140),(142,1205),(137,1314),(4,1314),(8,1205),(3,1140)],
-           [(1368,1078),(1442,1078),(1478,1140),(1468,1205),(1462,1314),(1338,1314),(1338,1205),(1322,1140)]]
-    for pl in polys: dd.polygon([(P(sx(x)),P(sy(y)-SHIFT)) for x,y in pl],fill=255)
-    tm=tm.filter(ImageFilter.GaussianBlur(P(1.2)))
-    torch=Image.fromarray(src); torch.putalpha(Image.fromarray(np.minimum(np.array(tm),src[...,3])))
-    c.alpha_composite(torch,(0,P(SHIFT)))
-    X0,X1=0.009,0.991; TOP=(0.0068,0.4995); BOT=(0.515,0.9946)
+    OFF=96; SC=390/1530
+    src=Image.open(G+'layers/arena_v4.png').convert('RGBA'); bg=src.resize((W,int(src.height*W/src.width)),Image.LANCZOS)
+    top=bg.crop((0,0,W,P(60))).resize((W,P(OFF)+P(60))).filter(ImageFilter.GaussianBlur(P(12))); c.alpha_composite(top,(0,0))
+    bot=bg.crop((0,bg.height-P(40),W,bg.height)).resize((W,H-P(OFF)-bg.height+P(40))); c.alpha_composite(bot,(0,P(OFF)+bg.height-P(40)))
+    a=np.array(bg); ramp=np.clip(np.arange(a.shape[0])/P(50),0,1); a[...,3]=(a[...,3]*ramp[:,None]).astype(np.uint8); c.alpha_composite(Image.fromarray(a),(0,P(OFF)))
+    grad(c,0,OFF+60,(8,5,24),0.9,0.0)
+    grad(c,690,844,(8,5,24),0,0.7)
+    sx=lambda x:x*SC; sy=lambda y:y*SC+OFF
+    RY=[1044,1116,1204,1292,1380,1412,1500,1612,1740,1876]
+    def edges(y):
+        pts=[(1080,186,1361),(1457,122,1451),(1845,23,1535)]
+        if y<=pts[1][0]: a,b=pts[0],pts[1]
+        else: a,b=pts[1],pts[2]
+        t=(y-a[0])/(b[0]-a[0]); return a[1]+(b[1]-a[1])*t, a[2]+(b[2]-a[2])*t
     def cell(col,row,fy=0.5):
-        y0,y1=(TOP if row<4 else BOT); r=row%4
-        q=cv2.perspectiveTransform(np.float32([[[(X0+(X1-X0)*(col+0.5)/6)*fw,(y0+(y1-y0)*(r+fy)/4)*fh]]]),M)[0,0]; return q[0]/K,q[1]/K
-    cw=lambda row: cell(1,row)[0]-cell(0,row)[0]
-    # bench
-    bench=Image.open(G+'layers/bench_1.png'); bench=bench.crop((0,0,bench.width,int(bench.height*0.72)))
-    bw=380; bh=bw*bench.height/bench.width; BY=548
-    paste(c,bench,(390-bw)/2,BY,bw,bh,fit=False)
-    PX=[105,200,290,380,465,555,645,740]
+        y0,y1=(RY[row],RY[row+1]) if row<4 else (RY[row+1],RY[row+2])
+        y=y0+(y1-y0)*fy; l,r=edges(y); x=l+(r-l)*(col+0.5)/6; return sx(x),sy(y)
+    def cw(row):
+        y0,y1=(RY[row],RY[row+1]) if row<4 else (RY[row+1],RY[row+2]); l,r=edges((y0+y1)/2); return (r-l)/6*SC
     if clean: return c,cell,cw
+    PEDX=[207,367,527,687,840,993,1153,1313]; PEDY=1977
     for i,n in enumerate(['loki','freya','oni']):
-        unit(c,n,(390-bw)/2+bw*PX[i]/851,BY+bh*0.42,cw(7)*1.75,back=False,bar=False)
+        unit(c,n,sx(PEDX[i]),sy(PEDY)+3,cw(7)*1.75,back=False,bar=False)
     enemy=[('koschei',0,2,1),('set',1,0,1),('medusa',1,4,2),('minotaur',2,1,1),('ares',2,3,2),('jorogumo',3,5,1)]
     own=[('thor',4,2,2),('athena',4,4,1),('raijin',5,1,1),('kitsune',5,3,2),('tengu',6,5,1),('anubis',7,2,1)]
     for n,row,col,st in sorted(enemy+own,key=lambda u:u[1]):
-        x,y=cell(col,row,0.6); isown=row>=4
+        x,y=cell(col,row,0.62); isown=row>=4
         unit(c,n,x,y,cw(row)*1.85,back=isown,flip=(isown and col>=3),hp=0.9 if isown else 0.65,own=isown,st=st)
     # top HUD
     circle_img(c,U+'front/anubis.png',10,12,46,zoom=1.9,oy=0.08)
