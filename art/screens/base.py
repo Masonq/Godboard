@@ -39,7 +39,7 @@ def battle(dim=0.0):
     # board into plaza
     flat=cv2.imread(G+'layers/board_flat.png',cv2.IMREAD_COLOR)[:,:,::-1]; fh,fw=flat.shape[:2]
     sx=lambda x:x*0.3103-42.4; sy=lambda y:y*0.3103+SHIFT
-    T0,T1,B0,B1,YT,YB=sx(352),sx(1188),sx(163),sx(1388),sy(654),sy(1288)
+    T0,T1,B0,B1,YT,YB=sx(306),sx(1232),sx(160),sx(1390),sy(652),sy(1290)
     dst=np.float32([[P(T0),P(YT)],[P(T1),P(YT)],[P(B1),P(YB)],[P(B0),P(YB)]])
     M=cv2.getPerspectiveTransform(np.float32([[0,0],[fw,0],[fw,fh],[0,fh]]),dst)
     warp=cv2.warpPerspective(np.dstack([flat,np.full((fh,fw),255,np.uint8)]),M,(W,H),flags=cv2.INTER_AREA,borderValue=(0,0,0,0))
