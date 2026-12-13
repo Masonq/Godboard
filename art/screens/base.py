@@ -39,12 +39,23 @@ def battle(dim=0.0):
     # board into plaza
     flat=cv2.imread(G+'layers/board_flat.png',cv2.IMREAD_COLOR)[:,:,::-1]; fh,fw=flat.shape[:2]
     sx=lambda x:x*0.3103-42.4; sy=lambda y:y*0.3103+SHIFT
-    T0,T1,B0,B1,YT,YB=sx(306),sx(1232),sx(160),sx(1390),sy(652),sy(1290)
+    T0,T1,B0,B1,YT,YB=sx(300),sx(1240),sx(148),sx(1402),sy(600),sy(1312)
     dst=np.float32([[P(T0),P(YT)],[P(T1),P(YT)],[P(B1),P(YB)],[P(B0),P(YB)]])
     M=cv2.getPerspectiveTransform(np.float32([[0,0],[fw,0],[fw,fh],[0,fh]]),dst)
-    warp=cv2.warpPerspective(np.dstack([flat,np.full((fh,fw),255,np.uint8)]),M,(W,H),flags=cv2.INTER_AREA,borderValue=(0,0,0,0))
+    al=np.full((fh,fw),255,np.uint8); k=int(fw*0.07)
+    for pts in ([(0,0),(k,0),(0,k)],[(fw,0),(fw-k,0),(fw,k)],[(0,fh),(k,fh),(0,fh-k)],[(fw,fh),(fw-k,fh),(fw,fh-k)]): cv2.fillPoly(al,[np.int32(pts)],0)
+    warp=cv2.warpPerspective(np.dstack([flat,al]),M,(W,H),flags=cv2.INTER_AREA,borderValue=(0,0,0,0))
     m=(warp[...,3]>0).astype(np.uint8)*255; sh=np.zeros((H,W,4),np.uint8); sh[...,3]=(cv2.GaussianBlur(np.roll(m,P(6),0),(0,0),P(6))*0.7).astype(np.uint8)
     c.alpha_composite(Image.fromarray(sh,'RGBA')); c.alpha_composite(Image.fromarray(warp,'RGBA'))
+    # torches from bg on top of board corners
+    src=np.array(bg); tm=Image.new('L',(W,H),0); dd=ImageDraw.Draw(tm)
+    TL=[(372,462),(400,462),(437,520),(432,580),(442,648),(333,648),(343,580),(336,520)]
+    polys=[TL,[(x+733,y) for x,y in TL],[(40,1072),(110,1072),(152,1140),(142,1205),(137,1314),(4,1314),(8,1205),(3,1140)],
+           [(1368,1078),(1442,1078),(1478,1140),(1468,1205),(1462,1314),(1338,1314),(1338,1205),(1322,1140)]]
+    for pl in polys: dd.polygon([(P(sx(x)),P(sy(y)-SHIFT)) for x,y in pl],fill=255)
+    tm=tm.filter(ImageFilter.GaussianBlur(P(1.2)))
+    torch=Image.fromarray(src); torch.putalpha(Image.fromarray(np.minimum(np.array(tm),src[...,3])))
+    c.alpha_composite(torch,(0,P(SHIFT)))
     X0,X1=0.009,0.991; TOP=(0.0068,0.4995); BOT=(0.515,0.9946)
     def cell(col,row,fy=0.5):
         y0,y1=(TOP if row<4 else BOT); r=row%4
