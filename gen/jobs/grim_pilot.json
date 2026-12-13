@@ -1,0 +1,24 @@
+{
+ "model": "nano-banana-3",
+ "res": "1K",
+ "items": [
+  {
+   "id": "boss_baal",
+   "aspect": "3:4",
+   "res": "2K",
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, saturated but dark palette of black, blood red, antique gold and ember orange, premium AAA mobile game quality. No text, no letters, no logos, no watermark, no border. Full-body character illustration of BAAL, demon king of the East: a tall gaunt crowned king in a long black-and-gold embroidered robe, his body carries THREE heads side by side on the shoulders \u2014 in the middle a pale handsome human head with a tall spiked golden crown, on his left shoulder a huge warty toad head, on his right shoulder a black cat head with glowing amber eyes; four long thin black SPIDER LEGS grow from his back and arch around him; one clawed hand reaches toward the viewer with a faint red magic glow. Standing pose, slightly turned 3/4 toward the viewer, menacing. The WHOLE figure is visible from the tip of the crown to the feet, centered, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "card_slash",
+   "aspect": "2:3",
+   "res": "1K",
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, saturated but dark palette of black, blood red, antique gold and ember orange, premium AAA mobile game quality. No text, no letters, no logos, no watermark, no border. Vertical card illustration for an attack card called 'Slash': a curved ritual dagger with a bone handle and gold guard, frozen mid-swing diagonally across the image, leaving a glowing crimson crescent trail of light and droplets of blood in the air; behind it a dark cathedral interior with candles, softly blurred. Dynamic, cinematic, the dagger large and centered, full-bleed artwork filling the whole picture edge to edge."
+  },
+  {
+   "id": "frame_strike",
+   "aspect": "2:3",
+   "res": "1K",
+   "prompt": "Game UI asset, front view, perfectly symmetrical: an ornate vertical playing-card FRAME for a dark gothic fantasy card game. Thin elegant border (about 6% of the width) of blackened iron with antique gold gothic filigree and tiny skulls in the corners; at the top center a small round socket holding a polished blood-red gem (for the cost number); at the bottom an ornate gold-trimmed dark nameplate banner spanning the width (for the card title, left empty); a faint crimson inner glow along the inner edge. The ENTIRE inside window of the frame is filled with perfectly flat solid pure green #00FF00, and everything outside the frame is also perfectly flat solid pure green #00FF00. Crisp clean edges, high detail metal and gold, no text, no letters, no picture inside, no shadow."
+  }
+ ]
+}
