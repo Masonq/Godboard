@@ -1,0 +1,14 @@
+{
+ "model": "nano-banana-3",
+ "res": "2K",
+ "refs": [
+  "art/layers/scenery.png"
+ ],
+ "items": [
+  {
+   "id": "library_bg",
+   "aspect": "9:16",
+   "prompt": "Vertical mobile game background, painted fantasy style matching the attached reference (deep purple night, warm gold light, soft glow). Interior of a grand ancient HALL OF HEROES library seen straight on from the front at eye level: tall dark stone walls with tall arched niches holding glowing golden statues silhouettes, shelves of old books and scrolls, banners in five colors hanging from the ceiling, golden candelabras with warm light, magical blue-violet floating dust and tiny sparkles, polished dark marble floor with faint golden rune circle. The CENTER and LOWER TWO THIRDS of the image are calm, dark and low-detail (UI cards will be placed on top), most detail and light at the top quarter and on the far left and right edges. No people, no characters, no creatures, no text, no letters, no logos, no UI."
+  }
+ ]
+}
