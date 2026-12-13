@@ -1,0 +1,438 @@
+{
+ "model": "nano-banana-3",
+ "items": [
+  {
+   "id": "op_bone_c",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/op_bone_c.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a CLOSED bone-and-skull chest made of old yellowed bones and leather. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "op_bone_o",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/op_bone_o.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: the same bone-and-skull chest made of old yellowed bones and leather, now OPEN with the lid raised, bright golden light and treasure glowing inside. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "op_iron_c",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/op_iron_c.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a CLOSED heavy blackened iron and dark oak chest with rivets. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "op_iron_o",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/op_iron_o.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: the same heavy blackened iron and dark oak chest with rivets, now OPEN with the lid raised, bright golden light and treasure glowing inside. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "op_gold_c",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/op_gold_c.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a CLOSED ornate gold treasure chest with engraved lions and red velvet. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "op_gold_o",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/op_gold_o.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: the same ornate gold treasure chest with engraved lions and red velvet, now OPEN with the lid raised, bright golden light and treasure glowing inside. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "op_hell_c",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/op_hell_c.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a CLOSED infernal chest of black obsidian with glowing red lava cracks and horns. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "op_hell_o",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/op_hell_o.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: the same infernal chest of black obsidian with glowing red lava cracks and horns, now OPEN with the lid raised, bright golden light and treasure glowing inside. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "op_prince_c",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/op_prince_c.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a CLOSED royal prince chest of black lacquer and gold with a small crown and a red wax seal. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "op_prince_o",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/op_prince_o.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: the same royal prince chest of black lacquer and gold with a small crown and a red wax seal, now OPEN with the lid raised, bright golden light and treasure glowing inside. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "face_blade",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/face_blade.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: one face of a carved bone-marble die, flat square tile with subtle cracks and an engraved inlaid a curved golden dagger symbol in the center. Fill the whole image edge to edge, no border. No text, no letters."
+  },
+  {
+   "id": "face_fire",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/face_fire.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: one face of a carved bone-marble die, flat square tile with subtle cracks and an engraved inlaid a golden flame symbol in the center. Fill the whole image edge to edge, no border. No text, no letters."
+  },
+  {
+   "id": "face_seal",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/face_seal.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: one face of a carved bone-marble die, flat square tile with subtle cracks and an engraved inlaid a golden pentagram seal in a circle symbol in the center. Fill the whole image edge to edge, no border. No text, no letters."
+  },
+  {
+   "id": "face_eye",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/face_eye.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: one face of a carved bone-marble die, flat square tile with subtle cracks and an engraved inlaid a golden all-seeing eye symbol in the center. Fill the whole image edge to edge, no border. No text, no letters."
+  },
+  {
+   "id": "btn_primary_l",
+   "aspect": "21:9",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/btn_primary_l.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a wide horizontal game BUTTON plate, empty in the middle (the label is added later), ornate metal rim. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "btn_secondary_l",
+   "aspect": "21:9",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/btn_secondary_l.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a wide horizontal game BUTTON plate, empty in the middle (the label is added later), ornate metal rim. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "btn_danger_l",
+   "aspect": "21:9",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/btn_danger_l.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a wide horizontal game BUTTON plate, empty in the middle (the label is added later), ornate metal rim. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "btn_main",
+   "aspect": "21:9",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/btn_main.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a wide horizontal game BUTTON plate, empty in the middle (the label is added later), ornate metal rim. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "btn_gold",
+   "aspect": "21:9",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/btn_gold.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a wide horizontal game BUTTON plate, empty in the middle (the label is added later), ornate metal rim. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "btn_dark",
+   "aspect": "21:9",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/btn_dark.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a wide horizontal game BUTTON plate, empty in the middle (the label is added later), ornate metal rim. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "btn_round",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/btn_round.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a round ornate gold medallion button, empty center. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "nav_shop",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/nav_shop.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a golden menu ICON of a bag of gold coins. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "nav_cards",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/nav_cards.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a golden menu ICON of two playing cards. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "nav_fight",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/nav_fight.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a golden menu ICON of two crossed swords on a gold medallion. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "nav_beast",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/nav_beast.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a golden menu ICON of an old open bestiary book with a demon skull. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "nav_friends",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/nav_friends.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a golden menu ICON of two hooded figures. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "ic_soul",
+   "aspect": "9:16",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/ic_soul.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a small glass soul vial with a glowing cyan ghostly flame inside. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "ic_brim",
+   "aspect": "3:4",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/ic_brim.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a cluster of glowing golden brimstone crystals. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "ic_key",
+   "aspect": "9:16",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/ic_key.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: an ornate gothic golden key with a pentagram head. The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "ui_round",
+   "aspect": "4:5",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/ui_round.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean.  The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "ui_pill",
+   "aspect": "21:9",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/ui_pill.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean.  The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "ui_socket",
+   "aspect": "4:5",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/ui_socket.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean.  The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "ui_chalice",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/ui_chalice.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean.  The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "ui_intent",
+   "aspect": "4:5",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/ui_intent.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean.  The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "hold_ring",
+   "aspect": "16:9",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/hold_ring.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean.  The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "hold_lock",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/hold_lock.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean.  The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "cup",
+   "aspect": "5:4",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/cup.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean.  The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "bg_lair",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/bg_lair.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a full-screen vertical background of a dark gothic demon-hunter lair hall with candles. Fill the whole image edge to edge, no border. No text, no letters."
+  },
+  {
+   "id": "bg_battle",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/bg_battle.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: a full-screen vertical background of a dark gothic cathedral battle hall. Fill the whole image edge to edge, no border. No text, no letters."
+  },
+  {
+   "id": "lair_altar",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/lair_altar.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean.  The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "lair_shelf",
+   "aspect": "21:9",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/lair_shelf.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean.  The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "table2",
+   "aspect": "16:9",
+   "res": "2K",
+   "refs": [
+    "gen/ref/grim/table2.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean.  The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "altar_front",
+   "aspect": "4:3",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/altar_front.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean.  The background around the object is perfectly flat solid magenta #FF00FF (no gradient, no shadow, no floor). The object is fully visible and centered with a small margin, nothing cropped. No text, no letters, no numbers."
+  },
+  {
+   "id": "bowl",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/bowl.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: top-down view of a dice tray: dark wood and iron rim with red velvet inside. Fill the whole image edge to edge, no border. No text, no letters."
+  },
+  {
+   "id": "hunter_novice",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/hunter_novice.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: round portrait of a young hooded female demon-hunter novice. Fill the whole image edge to edge, no border. No text, no letters."
+  },
+  {
+   "id": "ev_moon",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/ev_moon.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: round event picture: a huge blood moon over a demonic castle. Fill the whole image edge to edge, no border. No text, no letters."
+  },
+  {
+   "id": "ev_night",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/ev_night.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: round event picture: a lone hunter with a lantern walking at night to a glowing chapel. Fill the whole image edge to edge, no border. No text, no letters."
+  },
+  {
+   "id": "promo_mammon",
+   "aspect": "16:9",
+   "res": "1K",
+   "refs": [
+    "gen/ref/grim/promo_mammon.png",
+    "gen/out/grim_bosses/boss_mammon.png"
+   ],
+   "prompt": "Redraw the attached game asset from scratch as a NEW, higher-quality version for a premium dark gothic fantasy mobile game: keep exactly the same object, shape, silhouette, proportions, orientation and composition and the same colour scheme, but repaint it better \u2014 sharper crisp details, richer materials (worn antique gold, blackened iron, old dark wood, leather, marble), dramatic warm candlelight with a subtle crimson rim light, deep shadows, painterly yet clean. The object: wide promo banner: the demon prince Mammon exactly as he looks in the second attached image (golden skin, coin crown, purple and gold robe) in a hall of gold. Fill the whole image edge to edge, no border. No text, no letters."
+  }
+ ]
+}
