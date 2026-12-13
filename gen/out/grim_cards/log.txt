@@ -1,0 +1,14 @@
+card_whirl: ok 4.0 cr 23ms
+card_ward: ok 4.0 cr 24ms
+card_cut: ok 4.0 cr 22ms
+card_chains: ok 4.0 cr 22ms
+card_bleed: ok 4.0 cr 29ms
+card_brand: ok 4.0 cr 24ms
+card_wall: ok 4.0 cr 23ms
+card_censer: ok 4.0 cr 22ms
+card_inferno: ok 4.0 cr 23ms
+card_relic: ok 4.0 cr 22ms
+card_judgment: ok 4.0 cr 30ms
+card_fireball: ok 4.0 cr 51ms
+card_eclipse: ok 4.0 cr 51ms
+balance: {"code": 200, "msg": "success", "data": 274.0}
