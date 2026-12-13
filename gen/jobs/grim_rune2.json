@@ -1,0 +1,14 @@
+{
+ "model": "nano-banana-3",
+ "items": [
+  {
+   "id": "rune_blade2",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_runes/rune_fire.png"
+   ],
+   "prompt": "Game UI asset, front view: a single small RUNE EMBLEM icon for a dark gothic fantasy card game, it must read clearly at very small size on a dark background: a BOLD wide short dagger pointing up-right at a 45 degree diagonal, the blade is thick and broad, bright polished GOLD with a glowing warm white-gold edge, a heavy gold cross-guard and a short gold hilt with a ruby, chunky simple silhouette, a thin dark outline around it and a soft golden glow. Painterly but crisp. The emblem fills about 85% of the image, centered, nothing cropped. Background is perfectly flat solid pure green #00FF00, no glow on the background, no drop shadow. No text."
+  }
+ ]
+}
