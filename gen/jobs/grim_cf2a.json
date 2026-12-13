@@ -1,0 +1,11 @@
+{
+ "model": "nano-banana-3",
+ "items": [
+  {
+   "id": "cf2_common",
+   "aspect": "3:4",
+   "res": "1K",
+   "prompt": "Game UI asset, front view, perfectly symmetrical left-right: a premium playing-card FRAME for a dark gothic fantasy card game, portrait proportions 3:4. Exact layout:\n1) The card border is ornate dark weathered bronze and blackened iron with gothic filigree, about 5% of the width thick, tiny skull ornaments in the two bottom corners.\n2) TOP ART WINDOW: a large arched window occupying the top 62% of the card (rounded gothic arch at the top) \u2014 filled with perfectly flat solid pure green #00FF00.\n3) NAME BANNER: a wide horizontal ribbon scroll banner of dark leather with dark weathered bronze and blackened iron trim, spanning almost the full width, placed across the lower edge of the art window at about 58%-68% of the height, the banner face is plain and empty (a title will be printed on it).\n4) RARITY GEM: directly under the middle of the name banner a small faceted smoky grey-white quartz gem set in a dark weathered bronze and blackened iron mount.\n5) RUNE PLAQUE: the bottom 25% of the card is a dark carved stone plaque with a row of FOUR small round empty sockets (dark recessed circles with dark weathered bronze and blackened iron rims), evenly spaced and centered horizontally.\n6) Top-left corner: a round empty socket ring of dark weathered bronze and blackened iron, about 28% of the card width in diameter, overlapping the corner of the frame (a value medallion goes in it later) \u2014 its inside is flat pure green #00FF00.\nEverything outside the card is perfectly flat solid pure green #00FF00. Crisp clean edges, high-detail painted metal, warm candlelight shading, no text, no letters, no numbers, no symbols in the sockets, no picture inside the window, no drop shadow."
+  }
+ ]
+}
