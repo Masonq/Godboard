@@ -1,0 +1,56 @@
+{
+ "model": "nano-banana-3",
+ "items": [
+  {
+   "id": "hall_baal",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_halls/hall_gaap.png"
+   ],
+   "prompt": "Vertical full-screen background for a dark gothic fantasy mobile game, premium painterly quality, same art style, lighting and camera layout as the attached reference background (symmetrical hall seen from the middle at standing height, open floor in the center and a calm, darker lower third) \u2014 but a DIFFERENT room, do not copy its objects. No characters, no creatures, no furniture in the foreground, no text. Fill the image edge to edge. Room: the moonlit throne hall of a demon king of the East: tall gothic windows with a cold full moon, a huge red rose window at the far end above an empty black throne on steps, rows of candles, torn black banners, thin fog on a polished black marble floor."
+  },
+  {
+   "id": "hall_belphegor",
+   "aspect": "9:16",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_halls/hall_gaap.png"
+   ],
+   "prompt": "Vertical full-screen background for a dark gothic fantasy mobile game, premium painterly quality, same art style, lighting and camera layout as the attached reference background (symmetrical hall seen from the middle at standing height, open floor in the center and a calm, darker lower third) \u2014 but a DIFFERENT room, do not copy its objects. No characters, no creatures, no furniture in the foreground, no text. Fill the image edge to edge. Room: the drowsy hall of the prince of Sloth: heavy violet and purple velvet curtains, piles of silk cushions along the walls, dim sleepy candles burning low, slow violet smoke and haze hanging in the air, an empty oversized lounging throne far in the back, dark purple stone floor."
+  },
+  {
+   "id": "promo_wrath",
+   "aspect": "16:9",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_halls/hall_amon.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic warm candlelight and crimson rim light, deep shadows, premium AAA mobile game quality. No text, no letters, no logos, no watermark. Wide promo banner art for 'the Circle of Wrath' in hell: a vast hellish battlefield of black rock and rivers of lava under a burning red sky, a colossal horned silhouette of a wrathful demon lord in the smoke in the distance, broken swords stuck in the ground, embers in the air. Cinematic, epic, fill the whole image."
+  },
+  {
+   "id": "bot_avatar",
+   "aspect": "1:1",
+   "res": "1K",
+   "refs": [
+    "gen/out/grim_ui/face_seal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic warm candlelight and crimson rim light, deep shadows, premium AAA mobile game quality. No text, no letters, no logos, no watermark. App icon / emblem for a game called Grimroll about dice against demons: one carved bone die with a golden pentagram seal on its front face, tilted, wrapped by a thin crimson flame, two small demon horns of black iron rising behind it, on a deep black-crimson radial background with a soft gold glow. Centered, bold, readable at small size, fill the square."
+  },
+  {
+   "id": "bot_banner",
+   "aspect": "16:9",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_bosses/boss_mammon.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic warm candlelight and crimson rim light, deep shadows, premium AAA mobile game quality. No text, no letters, no logos, no watermark. Wide banner art for the game Grimroll (dice against demons): a demon hunter's hand throws three carved bone dice with golden symbols (dagger, flame, pentagram) toward a towering demon king silhouette with a golden crown and glowing eyes standing in a candle-lit gothic hall, motion of the dice, sparks. Leave calm dark space on the left third. Cinematic, fill the whole image."
+  },
+  {
+   "id": "boss_gaap",
+   "aspect": "3:4",
+   "res": "2K",
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic warm candlelight and crimson rim light, deep shadows, premium AAA mobile game quality. No text, no letters, no logos, no watermark. Full-body character illustration of GAAP, demon president and gaoler of hell: a tall gaunt demon with ash-grey skin and long curved black horns, NO crown, NO royal robe; he wears a dark iron jailer's armour with spikes and a ragged grey cloak, huge leathery BAT WINGS spread behind him, heavy iron CHAINS with open shackles wound around his forearms and dragging on the ground, a ring of big iron keys at his belt, cold pale-blue glowing eyes and a cold blue rim light mixing with crimson. Standing pose, slightly turned 3/4 toward the viewer, menacing. The WHOLE figure is visible from top to bottom including the wings, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  }
+ ]
+}
