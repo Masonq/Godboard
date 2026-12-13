@@ -1,0 +1,68 @@
+{
+ "model": "nano-banana-3",
+ "items": [
+  {
+   "id": "boss_agares",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, palette of black, blood red, antique gold and ember orange, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the attached reference image exactly, but it is a DIFFERENT character. No text, no letters, no logos, no watermark, no border. Full-body character illustration of AGARES, demon duke: a gaunt ancient old man with a long white beard and a tarnished bronze circlet, in heavy dark green and gold robes, RIDING a huge armored black crocodile that stands under him; on his raised left fist perches a goshawk with spread wings; his right hand holds a gnarled staff; the ground-cracking power of earthquakes: faint orange cracks glow on the crocodile's scales. Standing pose, slightly turned 3/4 toward the viewer, menacing. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "boss_amon",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, palette of black, blood red, antique gold and ember orange, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the attached reference image exactly, but it is a DIFFERENT character. No text, no letters, no logos, no watermark, no border. Full-body character illustration of AMON, demon marquis: a tall muscular humanoid with the black-feathered head of a RAVEN whose beak is full of sharp wolf teeth and spews a stream of fire, a mane of black wolf fur over his shoulders, a long scaly SERPENT tail curling behind him, dark iron armor with gold engraving, clawed hands, glowing ember eyes. Standing pose, slightly turned 3/4 toward the viewer, menacing. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "boss_belphegor",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, palette of black, blood red, antique gold and ember orange, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the attached reference image exactly, but it is a DIFFERENT character. No text, no letters, no logos, no watermark, no border. Full-body character illustration of BELPHEGOR, demon prince of Sloth: a huge corpulent horned demon with grey-violet skin, curled ram horns, a long unkempt beard, heavy-lidded sleepy glowing eyes, wearing a royal purple and gold robe draped open, lounging half-asleep on a massive carved stone throne-chair with gold ornaments, one hand propping his head, wisps of violet sleep-smoke drifting around him; regal, lazy and dangerous. The throne is part of the figure. Standing pose, slightly turned 3/4 toward the viewer, menacing. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "boss_plutus",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, palette of black, blood red, antique gold and ember orange, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the attached reference image exactly, but it is a DIFFERENT character. No text, no letters, no logos, no watermark, no border. Full-body character illustration of PLUTUS, the greedy guardian and toll collector of hell: a bloated hunched demon with the head of a mangy grey WOLF with drooling fangs, dressed in a rich crimson and gold usurer's coat stuffed with coins, holding big golden merchant scales in one clawed hand and a heavy chain with padlocks and a money bag in the other, gold coins spilling around his feet. Standing pose, slightly turned 3/4 toward the viewer, menacing. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "boss_gaap",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, palette of black, blood red, antique gold and ember orange, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the attached reference image exactly, but it is a DIFFERENT character. No text, no letters, no logos, no watermark, no border. Full-body character illustration of GAAP, demon president: a tall regal horned man with pale grey skin and a cruel calm face, huge leathery BAT WINGS spread behind him, long black and silver robes, heavy iron CHAINS with shackles wrapped around his arms and hanging from his hands, a small dark crown between his long horns, cold blue rim highlights mixing with the crimson. Standing pose, slightly turned 3/4 toward the viewer, menacing. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "boss_aim",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, palette of black, blood red, antique gold and ember orange, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the attached reference image exactly, but it is a DIFFERENT character. No text, no letters, no logos, no watermark, no border. Full-body character illustration of AIM, demon duke of fire: a man with THREE heads \u2014 a hissing SERPENT head on the left, a handsome human head in the middle with two burning star marks on the forehead, and a CAT head on the right \u2014 riding on a huge coiled VIPER, holding a flaming FIREBRAND torch high in one hand, robes of charred black and ember orange with glowing burning edges, sparks and embers around him. Standing pose, slightly turned 3/4 toward the viewer, menacing. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  },
+  {
+   "id": "boss_mammon",
+   "aspect": "3:4",
+   "res": "2K",
+   "refs": [
+    "gen/out/grim_pilot/boss_baal.png"
+   ],
+   "prompt": "Dark gothic fantasy game art, rich painterly oil-painting brushwork with crisp sharp details, dramatic lighting: warm golden candlelight from the front and a strong crimson rim light from behind, deep inky shadows, high contrast, palette of black, blood red, antique gold and ember orange, premium AAA mobile game quality. Match the art style, rendering, lighting and level of detail of the attached reference image exactly, but it is a DIFFERENT character. No text, no letters, no logos, no watermark, no border. Full-body character illustration of MAMMON, demon prince of Greed: a powerful tall demon whose skin is polished molten GOLD, wearing a tall crown made of stacked gold coins, a heavy royal robe of deep purple and gold, rings on every clawed finger, a golden chain with a huge ruby on his chest, holding a sack overflowing with gold coins, coins falling from his hands, greedy glowing amber eyes, regal and menacing. Standing pose, slightly turned 3/4 toward the viewer, menacing. The WHOLE figure is visible from top to bottom, centered, filling about 85% of the image height, with empty margin on all sides, nothing cropped. Background: plain flat even medium-grey studio background, no floor, no scenery, no cast shadow on the background."
+  }
+ ]
+}
