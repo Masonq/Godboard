@@ -1,0 +1,14 @@
+{
+ "model": "nano-banana-3",
+ "res": "1K",
+ "refs": [
+  "art/ui2/ui_reward_banner.png"
+ ],
+ "items": [
+  {
+   "id": "chest",
+   "aspect": "1:1",
+   "prompt": "Isolated mobile game icon on a plain flat light grey background, nothing else in the image, no text, no letters, no shadow on the background. Same painted fantasy style and colors as the attached reference (ornate gold, deep purple, warm glow). One single ornate CLOSED treasure chest, three-quarter front view, dark purple wood with thick carved gold bands and corners, a glowing blue gem lock in the front, faint golden light leaking from the lid seam. The chest fills 80% of the image, fully visible, centered, nothing cropped, crisp edges."
+  }
+ ]
+}
